@@ -21,7 +21,7 @@
 If using polarisation modes, it is critical to **check that the halfwave plate in AO188 is in and the observing program is running on garde!** This can be done via the instrument operator (e.g. Kudo-san or Julien) but it is possible to do it yourself. 
 
 #### To start HWP software and insert HWP
-1. connect to garde via VNC: `vncviewer garde.sum.naoj.org:2`, password: `WP_1rc5`
+1. connect to garde via VNC: `vncviewer garde.sum.naoj.org:2`, password: `PASSWORD REDACTED`
 2. You'll see the waveplate GUI if it is already running. If it is not running, start it buy typing `obsSTARTgen2sum`
 3. You can insert the HWP by pressing `select operation` on the `Stage (1/2-Waveplate)`, selecting `Move in` and then pressing `Move / Exec`. You should see the position move to 56.
 4. If ADI sync is desired, select `sync mode ADI` from the `select operation` menu of `Rotator (1/2 waveplate) and press `Move / Exec`
@@ -44,15 +44,6 @@ If you get an error, it means that the waveplate software is not running - talk 
 * `shw status` - Show position of HWP insertion stage. If position is 56, HWP is in the beam. If position is 0, it’s NOT in the beam.
 * `shw move 56` - Move the halfwave plate into the correct position.
 
-
-### SCExAO filters, etc.
-There are a few things in SCExAO that can block the light to VAMPIRES. Before moving anything, coordinate with the SCExAO team to make sure they're not doing something!
-
-<!--Try the following (all commands to be issued on `scexao2`:
-
-* `rhea_pickoff status` - check if Mike is stealing the light. If it's IN, then you can remove it with `rhea_pickoff out`.
-* `first_pickoff status` - or are the dastardly French stealing the light? It should be in the *Open* position. If it's in anything else, do `first_pickoff 1`. Do this even if you see some light on VAMPIRES, as it may be a dichroic!
-* `pywfs_pickoff status` - check the Pyramid WFS pickoff. It should be in position 7, *800 nm SP*. If it's in another position you can move it to the right one with `pywfs_pickoff 7` but make sure you check with Olivier / Julien first!-->
 
 
 ## Enabling g2cam
@@ -115,7 +106,7 @@ then from within the Matlab Command Window simply type `vControl` . If all goes 
 
 
 ### Set up other programs and windows 
-There are some other things you shoudl have open and visible in addition to vControl. 
+There are some other things you should have open and visible in addition to vControl. 
 
 * Firstly, make sure the Matlab Command Window is always open and visible, as this is where important warnings and errors will be displayed!
 * When using NRM masks, BramCam should be used to view the pupil and ensure mask alignment. Launch this by typing `bramcam &` at the shell. The pupil image can be zoomed/panned via the tools, and exposure/gain/stretch changed with keyboard commands, which can be obtained by pressing F1 in bramcam (the help and commands will appear in the terminal).
