@@ -1,4 +1,3 @@
-# VAMPIRES
 
 ## Observing notes and procedures
 
