@@ -6,8 +6,8 @@ This is a place for instructions, procedures, notes, and anything else needed to
 
 ### Categories
 _This is a (very) incomplete list to start with, and will be better organised as it is fleshed out._
-Something
-VAMPIRES
+* Something
+* [VAMPIRES](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES)
 
 
 
