@@ -50,7 +50,10 @@ If not already set up, there are a few things you may need to do before starting
 
 ## Setting up VAMPIRES computer session
 ### VNC session
-All operation should be conducted via VNC (not SSH) to ensure stable operation even if the remote connection drops out. The main VNC screen (5901) should already be running, so simply use yoru favourite VNC client (I use [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)) to connect to `133.40.162.196:5901`
+
+**Note:** IP addresses and passwords have been redacted. Please contact the SCExAO team directly for this information.
+
+All operation should be conducted via VNC (not SSH) to ensure stable operation even if the remote connection drops out. The main VNC screen (5901) should already be running, so simply use yoru favourite VNC client (I use [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)) to connect to `REDACTED:5901`
 
 The password is 
 ```
@@ -60,8 +63,7 @@ PASSWORD REDACTED
 If this doesn't work, it could be that the VNC server isn't running (e.g. due to a restart or careless user). You can start it via ssh:
 
 ~~~
-ssh lestat@133.40.162.196 
-vncserver --geometry 1920x1080
+ssh lestat@vampires ~/computer_config/system_installation/system_files/scexaoV/vncspawn
 ~~~
 
 The SSH password is `PASSWORD REDACTED`
@@ -81,7 +83,8 @@ Now you can open Matlab. Note:
 
 ~~~
 cd ~/code/vControl
-matlab &
+tmux new -s vControl
+matlab
 ~~~
 
 then from within the Matlab Command Window simply type `vControl` . If all goes well you'll see a bunch of devices intialise in the command window, and then the GUI will open. If you get an error there are some [troubleshooting steps here](troubleshooting.html).
@@ -89,11 +92,11 @@ then from within the Matlab Command Window simply type `vControl` . If all goes 
 
 
 ### Set up other programs and windows 
-There are some other things you shoudl have open and visible in addition to vControl. 
+There are some other things you should have open and visible in addition to vControl. 
 
 * Firstly, make sure the Matlab Command Window is always open and visible, as this is where important warnings and errors will be displayed!
-* When using NRM masks, BramCam should be used to view the pupil and ensure mask alignment. Launch this by typing `bramcam &` at the shell. The pupil image can be zoomed/panned via the tools, and exposure/gain/stretch changed with keyboard commands, which can be obtained by pressing F1 in bramcam (the help and commands will appear in the terminal).
-*  In addition to the local shell, a terminal window connected to scexao2 should be kept open (as various commands will be typed here. Just do `ssh -Y scexao@133.40.162.192`. No password is required. 
+* When using NRM masks or the Lyot stop, BramCam should be used to view the pupil and ensure mask alignment. Launch this by typing `bramcam &` at the shell. The pupil image can be zoomed/panned via the tools, and exposure/gain/stretch changed with keyboard commands, which can be obtained by pressing F1 in bramcam (the help and commands will appear in the terminal).
+*  In addition to the local shell, a terminal window connected to scexao2 should be kept open (as various commands will be typed here. Just do `ssh -Y scexao@REDACTED`. No password is required. 
 *  *TODO: add instructions for dm_displee & chuck, and garde*
 
 
@@ -174,7 +177,9 @@ Choose a mask from the Mask drop-down menu and press `Move Wheel` to move to the
 * 9 hole
 * 18HoleNudged
 * AnnulusNudged
-* and Mirror for high-quality pupil viewing with Bramcam.
+* Mirror (convenient for pupil-viewing or blocking light)
+* LyotStop
+* EmptySlot2 (convenient when using Lyot stop for quick switches)
 
 When moving the mask wheel (especially for the first time for a given mask on an observing run) you must look at Bramcam to make sure the mask is aligned properly. You may need to adjust Bramcam's exposure time / gain / stretch as per it's keyboard shortcuts (press F1 for help in Bramcam). If needed you can adjust the X and Y position using the `Steer Im/Pup` window as described subsequently. Make sure you keep the same positions for the whole run or it won't calibrate properly! 
 
