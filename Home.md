@@ -12,7 +12,7 @@ _This is a (very) incomplete list to start with, and will be better organised as
 
 ### VAMPIRES
 * [VAMPIRES-Observing: Polarimetry-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:--Polarimetry-mode)
-
+* [VAMPIRES-Observing: Halpha-SDI-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:-Halpha-SDI-mode)
 
 
 
