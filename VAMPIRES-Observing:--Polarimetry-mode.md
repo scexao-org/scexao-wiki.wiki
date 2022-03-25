@@ -60,7 +60,7 @@ All operation should be conducted via VNC (not SSH) to ensure stable operation e
 If this doesn't work, it could be that the VNC server isn't running (e.g. due to a restart or careless user). You can start it via ssh:
 
 ~~~
-ssh lestat@vampires ~/computer_config/system_installation/system_files/scexaoV/vncspawn
+ssh lestat@vampires cc-vncspawn
 ~~~
 
 ### Open vControl
