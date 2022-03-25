@@ -11,7 +11,7 @@ _This is a (very) incomplete list to start with, and will be better organised as
 * ...
 
 ### VAMPIRES
-* [VAMPIRES](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES)
+* [VAMPIRES](VAMPIRES-Observing:--Polarimetry-mode)
 
 
 
