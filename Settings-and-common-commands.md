@@ -30,5 +30,5 @@ where XX is the desired position angle, as per
 
 ### Coronagraph/Field stops
 
-Field stop commands are run on `scexao2` using the `vampires_fieldstop` command. This script takes `x` or `y` as sub-commands for the respective stages. Note that `x` and `y` **do not** correspond to the axes as seen on vControl from cam1. The recommended way to control the field stops is with the `vampires_coronagraph` bash TUI.
+Field stop commands are run on `scexao2`. The recommended way to control the field stops is with the `vampires_coronagraph` bash TUI, which has menus for fine-alignment and adjusting focus. This calls the `vampires_fieldstop` command behind the scenes. This script can take `x` or `y` as sub-commands for the respective stages. Note that `x` and `y` **do not** correspond to the axes as seen on vControl from cam1. The Lyot stop is controlled by the VAMPIRES pupil wheel (use `vControl`).
 
