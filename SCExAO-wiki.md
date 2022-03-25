@@ -1,5 +1,3 @@
-# SCExAO wiki
-
 Welcome to the scexao-wiki!
 
 This is a place for instructions, procedures, notes, and anything else needed to use the instrument or interpret data products. A final resting place for all those .txt files, Google docs, paper notebook pages and crayon drawings you have knocking about. Everyone, please add to this!
