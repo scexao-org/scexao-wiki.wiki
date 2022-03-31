@@ -48,11 +48,11 @@ The most up-to-date positions are stored in the configuration file `/home/lestat
 
 \# | Camera 1 | Camera 2 | Angle
 -|-|-|-
-1 | Defocus lens | Open | 0
+1 | Open | Defocus lens | 0
 2 | Open | Open | 45
 3 | 775-25 | 675-25 | 90
 4 | Continuum | H-alpha | 135
-5 | Open | Defocus lens | 180
+5 | Defocus lens| Open | 180
 6 | Open | Open | 225
 7 | 675-25 | 775-25 | 270
 7 | H-alpha | Continuum | 315
