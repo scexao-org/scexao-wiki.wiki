@@ -14,7 +14,8 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [VAMPIRES-Observing: Polarimetry-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:--Polarimetry-mode)
 * [VAMPIRES-Observing: Halpha-SDI-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:-Halpha-SDI-mode)
 
-
+### GLINT
+* [GLINT camera setup and logging](https://github.com/scexao-org/scexao-wiki/wiki/GLINT-Camera-setup)
 
 
 
