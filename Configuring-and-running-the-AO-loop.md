@@ -17,6 +17,8 @@ To initialize the DM loop start the following processes (by pressing `R` on the 
     * Set `loopON` (press enter)
 3. `mvalC2dm-0` - Apply calculated correction to DM
 
+To stop the any of these processes, press `ctrl-R` over the process. It is recommended to stop the processes in the reverse order that they were started.
+
 **Loop frequency**
 
 To change the loop frequency change the pyramid modulation in `aolconf > align > pyfr*`.
@@ -27,9 +29,9 @@ To change the loop frequency change the pyramid modulation in `aolconf > align >
 
 Calibration speckles are generated using `astrogrid`, which dynamically creates tip and tilt patterns which, when applied to the DM, create copies of the central PSF. This is extremely useful for coronagraphic imaging as a means to calibrate the photometry and astrometry of the star behind the focal plane mask. See [Sahoo et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020AJ....159..250S) for more technical details.
 
-**Warning:** astrogrid code is undergoing rapid changes, ask Olivier for most up-to-date details
-
 Astrogrid commands are run from the visible pyramid loop `scexao6:~/AOloop/AOloop-vispyr/vispyr`
+
+> :warning: The AO loop must be running for these scripts to take effect.
 
 ```bash
 ./scexao-astrogrid-on <amp>
