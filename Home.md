@@ -4,7 +4,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 
 ### SCExAO Bench
 * [Settings and common commands](https://github.com/scexao-org/scexao-wiki/wiki/Settings-and-common-commands)
-* Link to something...
+* [Configuring and running the AO loop](https://github.com/scexao-org/scexao-wiki/wiki/Configuring-and-running-the-AO-loop)
 * ...
 
 ### SCExAO Software
