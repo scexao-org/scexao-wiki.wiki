@@ -34,7 +34,7 @@ Astrogrid commands are run from the visible pyramid loop `scexao6:~/AOloop/AOloo
 > :warning: The AO loop must be running for these scripts to take effect.
 
 ```bash
-./scexao-astrogrid-on <amp>
+~/AOloop/AOloop-vispyr/vispyr $ ./scexao-astrogrid-on <amp>
 ```
 
 where the `<amp>` is modulation amplitude in micron. This uses the default pattern (bin 0 XY grid). To use a different pattern you will have to edit the script manually, or use one of the aliases present in that directory.
@@ -42,5 +42,5 @@ where the `<amp>` is modulation amplitude in micron. This uses the default patte
 To stop the grid
 
 ```bash
-./scexao-astrogrid-off
+~/AOloop/AOloop-vispyr/vispyr $ ./scexao-astrogrid-off
 ```
