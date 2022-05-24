@@ -1,6 +1,6 @@
 # Troubleshooting VAMPIRES
 
-> The beast can be tamed <br/> - B. Norris
+> The beast *can* be tamed <br/> - B. Norris
 
 ## `vControl` crashed / unresponsive / cameras not spinning / serial port issues
 
