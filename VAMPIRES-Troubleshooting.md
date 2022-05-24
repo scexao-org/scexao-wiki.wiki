@@ -7,7 +7,7 @@
 The following procedure will reset the cameras and the serial devices that seem most likely to cause hangups with `vControl`. You should not need to restart Matlab, but if you do first check if there are any running processes and kill them
 
 ```bash
-lestat@sonne $ ps aux | grep matlab
+lestat@sonne $ pgrep matlab
 lestat@sonne $ kill <the PID from the line above>
 ```
 
