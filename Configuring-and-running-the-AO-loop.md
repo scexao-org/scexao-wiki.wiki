@@ -3,7 +3,13 @@ The visible pyramid AO loop is controlled on `scexao6`/`scexaoRTC`.
 
 ## Initializing the loop
 
-From the function parameter monitor you should see a list of processes and tasks. The right PID column will be green if the process is running. You should see two processes running already: 
+First, start the function parameter structure (FPS) control
+
+```
+$ milk-fpsCTRL
+```
+
+From `fpsCTRL` you should see a list of processes and tasks. The right PID column will be green if the process is running. You should see two processes running already: 
 
 * `acquWFS-0` - ocam acquisition process
 * `DMch2disp-00` - DM combinator process
