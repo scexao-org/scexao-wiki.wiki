@@ -31,6 +31,30 @@ To change the loop frequency change the pyramid modulation in `aolconf > align >
 
 ## Applying artificial turbulence
 
+The artificial turbulence generator can apply a filtered Kolmogorov phase screen directly to the DM allowing testing of realistic observing scenarios. The phase screens are generated using the parameters in `aolconf`
+
+```
+# from scexao6
+cd ~/AOloop/AOloop0
+./aolconf -n
+```
+
+go to "Test Mode" (hotkey `t`), then go to the second heading (hotkey `2`).
+
+> 📁 You can stream directly from the generator, or from a file. It is much faster and more stable to write to file first, and then stream that file.
+
+Some of the settings only apply during screen generation (i.e., when written to file), and others are effective when streaming. The table below roughly describes the parameters
+
+| Parameter | Typ. Value | Description |
+|-|-|-|
+| DMtamp | 0.08 um | Total RMS amplitude of phase screen *AFTER* filtering, only applied when writing to file |
+| DMtampmult | 1.0 | Multiplier for phase screen RMS amplitude during streaming |
+| DMtws | 15 m/s | Wind speed (using frozen-flow hypothesis) of a single layer, only applied when writing to file |
+| DMtlo | 0.1 | High-pass filter attenuation factor for removing low-order Zernike modes, like tip and tilt. This helps mimic the filtering accomplished by AO188, only applied when writing to file. Note: the RMS amplitude (`DMtamp`) is normalized *AFTER* this filtering |
+| DMttint | 300 us | Interval between frames in the generated file. Must be shorter than the DM loop speed to avoid aliasing, but too short generates a very large file |
+| DMttintmult | 1.0 | Multiplier to affect interval between phase screen frames during streaming, effectively changing the wind speed |
+
+
 ## Calibration speckles
 
 Calibration speckles are generated using `astrogrid`, which dynamically creates tip and tilt patterns which, when applied to the DM, create copies of the central PSF. This is extremely useful for coronagraphic imaging as a means to calibrate the photometry and astrometry of the star behind the focal plane mask. See [Sahoo et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020AJ....159..250S) for more technical details.
