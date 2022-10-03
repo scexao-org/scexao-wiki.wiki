@@ -20,4 +20,5 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [GLINT camera setup and logging](https://github.com/scexao-org/scexao-wiki/wiki/GLINT-Camera-setup)
 
 
-
+### Telemetry
+* [SCExAO Telemetry](https://github.com/scexao-org/scexao-wiki/wiki/Telemetry)
