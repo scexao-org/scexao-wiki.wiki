@@ -12,6 +12,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 
 ### VAMPIRES
 * [Settings and common commands](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-settings)
+* [Camera control](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-cameras
 * [VAMPIRES-Observing: Polarimetry-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:--Polarimetry-mode)
 * [VAMPIRES-Observing: Halpha-SDI-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:-Halpha-SDI-mode)
 * [Troubleshooting VAMPIRES](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Troubleshooting)
