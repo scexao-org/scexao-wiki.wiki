@@ -51,8 +51,10 @@ The most up-to-date positions are stored in the configuration file `/home/lestat
 4 | Continuum | H-alpha | 135
 5 | Defocus lens| Open | 180
 6 | Open | Open | 225
-7 | 675-25 | 775-25 | 270
-7 | H-alpha | Continuum | 315
+7 | 675-25 | 775-25 | 270*
+8 | H-alpha | Continuum | 315
+
+* Position suitable for the 700nm SP / 750nm SP beamsplitters.
 
 ### Coronagraph/Field stops
 
