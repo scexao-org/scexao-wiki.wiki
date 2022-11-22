@@ -54,7 +54,7 @@ The most up-to-date positions are stored in the configuration file `/home/lestat
 7 | 675-25 | 775-25 | 270*
 8 | H-alpha | Continuum | 315
 
-\* Position suitable for the 700nm SP / 750nm SP beamsplitters.
+\* *Position suitable for the 700nm SP / 750nm SP beamsplitters. Beamsplitter 4 (700nm SP) has the best alignment of the two.*
 
 ### Coronagraph/Field stops
 
