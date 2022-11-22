@@ -53,8 +53,7 @@ The most up-to-date positions are stored in the configuration file `/home/lestat
 6 | Open | Open | 225
 7 | 675-25 | 775-25 | 270*
 8 | H-alpha | Continuum | 315
-
-* Position suitable for the 700nm SP / 750nm SP beamsplitters.
+\* Position suitable for the 700nm SP / 750nm SP beamsplitters.
 
 ### Coronagraph/Field stops
 
