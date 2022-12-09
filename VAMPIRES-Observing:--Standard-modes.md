@@ -14,7 +14,7 @@
 * 😎 **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired) 
 * **[Ensure g2cam is running (to allow archiving)](#sec_rung2cam)**
 * 😎 **Ensure the polarised beamsplitter is in** - do `conex 8 PA 45` in a VAMPIRES terminal, or
-* 📷 ** Remove the beamsplitter for single-camera mode - do `conex 8 PA 0` in a VAMPIRES terminal
+* 📷 **Remove the beamsplitter for single-camera mode - do `conex 8 PA 0` in a VAMPIRES terminal
 * **Ensure no differential filters or lenses are in** do `conex 9 PA 45`
 * 😎 **Ensure `Enable HWP` is checked**
 * 😎 **If syncing HWP with CHARIS** - [see here](#sec_waitCHARIS). 
@@ -52,7 +52,7 @@ Once you've read this all and are a pro, here is a quick reminder:
 * 😎 Make sure QWPs move when filter is changed and the HWP moves successfully (i.e. look for successful messages in the console)
 * Make sure frame counts progress as expected, and make sure via GINGA that archiving is happening.
 
-> *No. of cubes taken = no. of loops * 4. A single cube may be taken by pressing `Execute Acquisition` instead of desired.
+> *📷No. of cubes taken = no. of loops * 4. A single cube may be taken by pressing `Execute Acquisition` instead of desired.
 
 # Setting up observing session
 If not already set up, there are a few things you may need to do before starting:
