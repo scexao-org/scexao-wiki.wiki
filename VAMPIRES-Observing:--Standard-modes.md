@@ -51,6 +51,7 @@ Once you've read this all and are a pro, here is a quick reminder:
 * Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!*
 * 😎 Make sure QWPs move when filter is changed and the HWP moves successfully (i.e. look for successful messages in the console)
 * Make sure frame counts progress as expected, and make sure via GINGA that archiving is happening.
+* To finish acquiring data before specified no. of loops have finished - just press the `Abort!` button and *wait patiently*. It will save out the current cube and set various things back to nominal, then once the GUI returns to the grey screen you can do the next task. 
 
 > *📷No. of cubes taken = no. of loops * 4. A single cube may be taken by pressing `Execute Acquisition` instead of desired.
 
