@@ -1,3 +1,9 @@
+> Most information in this doc applies to polarimetric and single-camera imaging modes. 
+> 
+> 😎 Indicates items specific to polarisation mode
+> 
+> 📷 Indicates items specific to single-camera mode
+
 * [Observing procedure overview](#sec_overview)
 * [Setting up vControl](#sec_setupVControl)
 * [Acquiring data](#sec_acquireData)
