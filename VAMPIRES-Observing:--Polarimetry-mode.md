@@ -6,7 +6,7 @@
 
 ### Important: check before you start:
 * **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired)
-* **[Ensure g2cam is running (to allow archiving)](sec_rung2cam)**
+* **[Ensure g2cam is running (to allow archiving)](#sec_rung2cam)**
 * **Ensure the polarised beamsplitter is in** - do `conex 8 PA 45` in a VAMPIRES terminal
 * **Ensure no differential filters or lenses are in** do `conex 9 PA 45`
 * **Ensure `Enable HWP` is checked**
