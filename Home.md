@@ -14,7 +14,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [Settings and common commands](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-settings)
 * [VAMPIRES-Observing: Polarimetry-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:--Polarimetry-mode)
 * [VAMPIRES-Observing: Halpha-SDI-mode](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Observing:-Halpha-SDI-mode)
-* [Camera streaming control](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Camera-Settings-and-Control)
+* [VAMPIRES Pupil viewing camera](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Camera-Settings-and-Control)
 * [Troubleshooting VAMPIRES](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Troubleshooting)
 
 ### GLINT
