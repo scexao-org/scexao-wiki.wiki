@@ -223,7 +223,7 @@ An internal watchdog timer checks that new frames arrive in a reasonable time. I
 
 However other things can possibly go wrong, including network problems or other failures which mean you won't see the error messages. A separate watchdog script can be run locally, described [here](troubleshooting.html#sec_alertScript).
 
-In more serious errors, the cameras may stop working or not even initialise - see [here](troubleshooting.html#sec_acqHangErr) for the solution.
+In more serious errors, the cameras may stop working or not even initialise - see [here](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Troubleshooting) for the solution.
 
 
 ### Aborting an acquisition series
