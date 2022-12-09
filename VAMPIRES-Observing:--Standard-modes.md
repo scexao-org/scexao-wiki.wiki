@@ -1,8 +1,6 @@
-> Most information in this doc applies to polarimetric and single-camera imaging modes. 
-> 
-> 😎 Indicates items specific to polarisation mode
-> 
-> 📷 Indicates items specific to single-camera mode
+* **Most information in this doc applies to polarimetric and single-camera imaging modes.**
+* 😎 **Indicates items specific to polarisation mode** 
+* 📷 **Indicates items specific to single-camera mode**
 
 * [Observing procedure overview](#sec_overview)
 * [Setting up vControl](#sec_setupVControl)
@@ -11,12 +9,12 @@
  
 
 ### Important: check before you start:
-* **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired)
+* **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired) 😎
 * **[Ensure g2cam is running (to allow archiving)](#sec_rung2cam)**
 * **Ensure the polarised beamsplitter is in** - do `conex 8 PA 45` in a VAMPIRES terminal
 * **Ensure no differential filters or lenses are in** do `conex 9 PA 45`
-* **Ensure `Enable HWP` is checked**
-* **If syncing HWP with CHARIS** - [see here](#sec_waitCHARIS).
+* **Ensure `Enable HWP` is checked** 😎
+* **If syncing HWP with CHARIS** - [see here](#sec_waitCHARIS). 😎
 
 
 ### Introduction
@@ -48,7 +46,7 @@ Once you've read this all and are a pro, here is a quick reminder:
 * Enter a filename prefix
 	* Naming convention is `targetname_setnumber`, e.g. `alfOri_01`, to correspond to entries in the log. Timestamps and metadata are appended automatically. 
 * Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!
-* Make sure QWPs move correctly, frame counts progress as expected and the HWP moves successfully (i.e. look for successful messages in the console). 
+* Make sure QWPs move correctly, frame counts progress as expected and the HWP moves successfully (i.e. look for successful messages in the console). 😎
 
 
 # Setting up observing session
@@ -125,7 +123,7 @@ There are some other things you should have open and visible in addition to vCon
 
 
 <a name="sec_waitCHARIS"></a>
-## Synchronising HWP with CHARIS
+## Synchronising HWP with CHARIS 😎
 Make sure **total cycle time of VAMPIRES is less than that of CHARIS**. VAMPIRES cycle time is the time taken to acquire a cube, rotate the HWP and write the data to disk. An estimate of the data acquisition time is just `t_int * n_frames` but you'll need to add extra time to allow for file saving etc - so test to be sure.
 
 Then check the `Wait for CHARIS` checkbox in the GUI. In this mode, it will
