@@ -48,9 +48,10 @@ Once you've read this all and are a pro, here is a quick reminder:
 	* Be sure to put the decided integration time in the Acquisition Settings panel, in microseconds!
 * Enter a filename prefix
 	* Naming convention is `targetname_setnumber`, e.g. `alfOri_01`, to correspond to entries in the log. Timestamps and metadata are appended automatically. 
-* Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!
-* Make sure QWPs move correctly, frame counts progress as expected and the HWP moves successfully (i.e. look for successful messages in the console). 😎
+* Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!*
+* Make sure QWPs move correctly, frame counts progress as expected and the HWP moves successfully (i.e. look for successful messages in the console), and make sure archiving is happening.
 
+> *No. of cubes taken = no. of loops * 4. A single cube may be taken by pressing `Execute Acquisition` instead of desired.
 
 # Setting up observing session
 If not already set up, there are a few things you may need to do before starting:
