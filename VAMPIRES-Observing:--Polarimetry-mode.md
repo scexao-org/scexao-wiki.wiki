@@ -90,7 +90,7 @@ then from within the Matlab Command Window simply type `vControl`. If all goes w
 There are some other things you should have open and visible in addition to vControl. 
 
 * Firstly, make sure the Matlab Command Window is always open and visible, as this is where important warnings and errors will be displayed!
-* When using NRM masks or the Lyot stop, BramCam should be used to view the pupil and ensure mask alignment. Launch this by typing `bramcam &` at the shell. The pupil image can be zoomed/panned via the tools, and exposure/gain/stretch changed with keyboard commands, which can be obtained by pressing F1 in bramcam (the help and commands will appear in the terminal).
+* When using NRM masks or the Lyot stop, the [pupil viewing camera](https://github.com/scexao-org/scexao-wiki/wiki/VAMPIRES-Pupil-viewing-camera) should be used to view the pupil and ensure mask alignment.
 * In addition to the local shell, a terminal window connected to scexao2 should be kept open (as various commands will be typed here. Just do `ssh -Y scexao@REDACTED`. No password is required. 
 * If you want to observe the main instrument control (i.e., `dm_displee`, `chuckcam`, ...) connect to the `scexao2` VNC server at `REDACTED:5901` (remember to use `-shared`!).
 
