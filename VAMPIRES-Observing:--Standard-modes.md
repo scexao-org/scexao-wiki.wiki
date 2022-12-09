@@ -49,7 +49,8 @@ Once you've read this all and are a pro, here is a quick reminder:
 * Enter a filename prefix
 	* Naming convention is `targetname_setnumber`, e.g. `alfOri_01`, to correspond to entries in the log. Timestamps and metadata are appended automatically. 
 * Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!*
-* Make sure QWPs move correctly, frame counts progress as expected and the HWP moves successfully (i.e. look for successful messages in the console), and make sure archiving is happening.
+* 😎 Make sure QWPs move when filter is changed and the HWP moves successfully (i.e. look for successful messages in the console)
+* Make sure frame counts progress as expected, and make sure via GINGA that archiving is happening.
 
 > *No. of cubes taken = no. of loops * 4. A single cube may be taken by pressing `Execute Acquisition` instead of desired.
 
