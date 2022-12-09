@@ -93,7 +93,7 @@ For data to be archived to gen2, the local g2cam process must be running on the 
 **To confirm it is running** 
 
 * Find the open terminal window which has the label `lestat@sonne: ~/code/vControl/run_gen2`
-* Perform a test acqusition by ensuring the `ARCHIVE TO Gen2` box is checked in the vControl GUI and pressing `Execute Series`. 
+* Perform a test acquisition by ensuring the `ARCHIVE TO Gen2` box is checked in the vControl GUI and pressing `Execute Acquisition`. 
 * You should see the archiving requests, including the filename and current time, show up in the termnal window.
 
 **If archiving appears not to be working**
