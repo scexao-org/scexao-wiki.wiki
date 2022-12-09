@@ -6,7 +6,7 @@
 
 ### Important: check before you start:
 * **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired)
-* **Ensure g2cam is running (to allow archiving)**
+* **[Ensure g2cam is running (to allow archiving)](sec_rung2cam)**
 * **Ensure the polarised beamsplitter is in** - do `conex 8 PA 45` in a VAMPIRES terminal
 * **Ensure no differential filters or lenses are in** do `conex 9 PA 45`
 * **Ensure `Enable HWP` is checked**
@@ -84,6 +84,28 @@ matlab
 then from within the Matlab Command Window simply type `vControl`. If all goes well you'll see a bunch of devices initialise in the command window, and then the GUI will open. If you get an error there are some [troubleshooting steps here](troubleshooting.html).
 
 **Note:** Do not try and launch multiple instances of `vControl` (e.g., in a separate VNC server). This kills the beast.
+
+
+<a name="sec_rung2cam"></a>
+### Running g2cam to enable archiving
+For data to be archived to gen2, the local g2cam process must be running on the VAMPIRES computer, via the `run_gen2` script. This should usually be left running in a terminal window, but it is important to confirm this before observing, or frames will not be archived.
+
+**To confirm it is running** 
+
+* Find the open terminal window which has the label `lestat@sonne: ~/code/vControl/run_gen2`
+* Perform a test acqusition by ensuring the `ARCHIVE TO Gen2` box is checked in the vControl GUI and pressing `Execute Series`. 
+* You should see the archiving requests, including the filename and current time, show up in the termnal window.
+
+**If archiving appears not to be working**
+
+* If you can't find it, double check it's not running in some other window by doing `ps aux | grep gen2`
+* If you have found it but is stalled, terminate the currently running g2cam process by hitting ctrl+c in its terminal window
+* Restart the g2cam process by opening a new terminal window, and doing
+
+~~~
+cd ~/code/vControl/run_gen2
+./run_g2cam.sh
+~~~
 
 
 ### Set up other programs and windows 
