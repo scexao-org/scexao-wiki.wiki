@@ -286,6 +286,26 @@ When done, exit vControl by pressing the `Exit` button at the bottom of the vCon
 
 > Always exit vControl by pressing the `Exit' button at the bottom of the GUI window. Otherwise it will not shut down the cameras properly and could lead to damage.
 
+## Nominal State
+
+There is a script to return VAMPIRES to its nominal state (as hard-coded into the script) that can be run at the end of the night or when things get weird.
+
+```
+$ vampires_nominal -h
+Returns VAMPIRES to its nominal bench state.
+
+1. Returns beamsplitter to polarizing cube
+2. Returns differential wheel to Open/Open
+3. Moves pupil wheel to "EmptySlot"
+4. Moves focus to 16 mm
+5. Removes any focal plane masks
+
+Usage:
+    vampires_nominal [-h | --help]
+
+Options:
+    -h --help      Display this help message
+```
 
 
 
