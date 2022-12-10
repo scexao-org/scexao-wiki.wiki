@@ -35,7 +35,7 @@ This section will go through the observing procedure step-by-step.
 Once you've read this all and are a pro, here is a quick reminder:
 
 * Set up session and launch vControl (as described below)
-* Enable archiving to gen2 if desired by checking the `ARCHIVE TO Gen2` checkbox
+* Enable archiving to gen2 if desired by checking the `ARCHIVE TO Gen2` checkbox <img width="111" align="center" src="https://user-images.githubusercontent.com/14099459/206818991-5501753a-c422-4b92-8ee0-be209159a7eb.png">
 * Set camera subwindow and integration times. Some suggested settings for masking:
 	* H width & V width: 256
 	* Exp time (in Camera Control): 0.01 s
@@ -43,7 +43,7 @@ Once you've read this all and are a pro, here is a quick reminder:
 	* Num Frms: 1600
 * Insert desired mask (if needed) and filter
 * Start live video and, with help of Peak Flux readout or line profile, adjust exposure time and EM Gain.
-	* Be sure to put the decided integration time in the Acquisition Settings panel, in microseconds!
+> ⚠️ Be sure to put the decided integration time in the Acquisition Settings panel, in microseconds!
 * Enter a filename prefix
 	* Naming convention is `targetname_setnumber`, e.g. `alfOri_01`, to correspond to entries in the log. Timestamps and metadata are appended automatically. 
 * Put desired number of loops in `Loop` in the Acquisition panel, and hit `Execute Series`!*
