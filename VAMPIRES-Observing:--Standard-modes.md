@@ -264,7 +264,23 @@ Once you’ve aborted, things may be unstable (the Andor camera gets quite upset
 
 <a name="sec_finishing"></a>
 # Finishing observing
-When you've finished, there's not much to do, except take a dark frame. The easiest way is to put the `Mirror` into position in the mask wheel to block all light, and then take a single series with the same integration times and EM Gains as used throughout the night.
+
+When you've finished, there's not much to do, except take a dark frame. 
+
+## Dark Frames
+
+A script is provided to check for unique combinations of exposure times and EM gain settings, which can be run on many files to determine which darks to take.
+
+```
+$ cd /mnt/data/20220224
+$ find_dark_settings ABAur*.fits HD32297*.fits
+Exp. time:  0.250 [s] /   250000 [us] EM Gain: 300
+Exp. time:  0.500 [s] /   500000 [us] EM Gain: 300
+```
+
+To take darks, the simplest method is to put the `Mirror` into position in the pupil mask wheel to block all light, and then take a single series with the same integration times and EM Gains as used throughout the night.
+
+## Exiting vControl
 
 When done, exit vControl by pressing the `Exit` button at the bottom of the vControl window. This will also close the camera's shutters, protecting them from bright daytime engineering.
 
