@@ -2,6 +2,32 @@
 
 Run commands on VAMPIRES computer (`sonne`)
 
+<a name="sec_acqcubesettings"></a>
+### Acqusition and cube-size settings
+The integration time per frame, the number of frames per cube and the window size can all be set independently, but here are some guidelines.
+
+In general, *cubes should not be longer than ~1 minute*, as the cube length is also the amount of time that you have to wait after pressing Abort, etc. 
+
+
+**Maximum safe cube sizes** - Cubes should not be bigger than that shown in teh following table, or nasty slowdowns / OOM errors can occur.
+
+
+| **Window Size** | **Min. t_int** | **Recommended max frames/cube** | **Total t_int** | **Total overhead** |
+|-----------------|----------------|---------------------------------|-----------------|--------------------|
+| 128             | 5 ms           | 12000                           | 60 s            | 12 s               |
+| 256             | 10 ms          | 4000                            | 40 s            | 16 s               |
+| 384             | 14 ms          | 2000                           | 30 s            | 18 s               |
+| 512             | 19 ms          | 1000                            | 19 s            | 18 s               |
+
+
+
+**File saving overhead**
+For large frame sizes there is considerable time overhead in saving data after acqusition has been completed, resulting in a low duty cycle. 
+
+**Polarisation considerations**
+When in polarisation mode, it is best to have one frame per HWP position, which is often chosen to be ~1 minute. 
+
+
 ### Beamsplitter wheel
 
 The beamsplitter wheel can be controlled via the `vampires_beamsplitter` command on `sonne`.
