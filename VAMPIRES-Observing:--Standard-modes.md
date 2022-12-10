@@ -14,23 +14,20 @@
 * 😎 **Insert HWP into AO188 when using polarisation mode** (and enable ADI sync if desired) 
 * **[Ensure g2cam is running (to allow archiving)](#sec_rung2cam)**
 * 😎 **Ensure the polarised beamsplitter is in** - do `vampires_beamsplitter 2` in a VAMPIRES terminal, or
-* 📷 **Remove the beamsplitter for single-camera mode - do `vampires_beamsplitter 1` in a VAMPIRES terminal (positions `3`, `5`, and `7` also work)
+* 📷 **Remove the beamsplitter for single-camera mode** - do `vampires_beamsplitter 1` in a VAMPIRES terminal (positions `3`, `5`, and `7` also work)
 * **Ensure no differential filters or lenses are in** do `vampires_diffwheel 2`
 * 😎 **Ensure `Enable HWP` is checked** <img width="111" align="center" alt="Screen Shot 2022-12-09 at 14 22 21" src="https://user-images.githubusercontent.com/14099459/206818056-39d9b3c5-082f-43f9-b35c-ad2c9e9880de.png">
 * 😎 **If syncing HWP with CHARIS** - [see here](#sec_waitCHARIS). 
 
 
 ### Introduction
-The most common mode for VAMPIRES operation is the differential polarisation mode. Most steps are common between NRM and full-pupil mode; simply set the NRM mask wheel to `EmptySlot` for full-pupil mode. Other options are the same.
+The most common mode for VAMPIRES operation is the differential polarisation mode. Most steps are common between NRM and full-pupil mode; simply set the NRM mask wheel to `EmptySlot` or `EmptySlot2` for full-pupil mode. Other options are the same.
 
 To acquire data, vControl sends the chosen timing settings via ethernet to a separate Raspberry Pi computer, operating in near-realtime, which in turn sends near-realtime control signals to an Arduino-based microcontroller. The microcontroller runs in true realtime, sending precise timing signals (~5 microsecond precision) to the camera triggers and FLC modulator.
 
 However when viewing live video in realtime in vControl, all triggering is taking place internally within the cameras and the FLC is not used. **This means that integration time settings set for live video preview are not necessarily the same as being used for acquisition - so be careful!**.
 
 This section will go through the observing procedure step-by-step.
-
-
-
 
 <a name="sec_overview"></a>
 # Observing procedure overview
