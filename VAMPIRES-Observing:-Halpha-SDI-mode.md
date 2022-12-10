@@ -3,8 +3,8 @@
 This is mostly the same as the PDI mode (so read those instructions), with some differences a detailed here.
 
 ## Setup for SDI mode
-1. Insert the non-polarised beamsplitter: `conex 8 PA 224.65`
-2. Insert the first differential filter pair `conex 9 PA 135`
+1. Insert the non-polarised beamsplitter: `vampires_beamsplitter 6`
+2. Insert the first differential filter pair `vampires_diffwheel 4`
 3. Set internal VAMPIRES filter to `Open`
 4. Set integration time and EM gain as desired. **Maximum integration time is 1 second**. Be sure to put this in the `Acquisition settings` box in microseconds (so 1 second is 1000000).
 
@@ -17,5 +17,5 @@ This is mostly the same as the PDI mode (so read those instructions), with some 
 
 
 ## Finishing SDI mode
-1. Insert the polarised beamsplitter: `conex 8 PA 45`
-2. Remove the differential lens pair `conex 9 PA 45`
+1. Insert the polarised beamsplitter: `vampires_beamsplitter 2`
+2. Remove the differential lens pair `vampires_diffwheel 2`
