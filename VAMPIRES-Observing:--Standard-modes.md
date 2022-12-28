@@ -18,7 +18,7 @@
 > ⛔️ adding or removing the beamsplitter causes ~4 mm of focus shift, so make sure to refocus accordingly when changing modes.
 * **Ensure no differential filters or lenses are in** do `vampires_diffwheel 2`
 * 😎 **Ensure `Enable HWP` is checked** <img width="111" align="center" alt="Screen Shot 2022-12-09 at 14 22 21" src="https://user-images.githubusercontent.com/14099459/206818056-39d9b3c5-082f-43f9-b35c-ad2c9e9880de.png">
-* 😎 **If syncing HWP with CHARIS** - [see here](#sec_waitCHARIS). 
+* 😎 **If syncing HWP with CHARIS or FPDI** - [see here](#sec_waitCHARIS).
 
 
 ### Introduction
@@ -127,14 +127,28 @@ There are some other things you should have open and visible in addition to vCon
 
 
 <a name="sec_waitCHARIS"></a>
-## Synchronising HWP with CHARIS 😎
+## Synchronising HWP with CHARIS / FPDI 😎
 Make sure **total cycle time of VAMPIRES is less than that of CHARIS**. VAMPIRES cycle time is the time taken to acquire a cube, rotate the HWP and write the data to disk. An estimate of the data acquisition time is just `t_int * n_frames` but you'll need to add extra time to allow for file saving etc - so test to be sure.
 
-Then check the `Wait for CHARIS` checkbox in the GUI. In this mode, it will
+Then check the `Wait for CHARIS` checkbox in the GUI. In this mode, it will:
 
 1. Acquire a cube when `Execute Series` is pressed
-2. Stop and wait to receive a signal from CHARIS
+2. Stop and wait to receive a signal from scexao2. scexao2 middlemans between CHARIS and Vampires to ensure FPDI is synchronized as well.
 3. Rotate the HWP and acquire the next cube.
+
+You must make sure that an instance of the scexao2 HWP daemon is running.
+- Locate (and then kill) an existing PDI daemon by running `pgrep -lf hwpsync` on scexao2.
+- Start one with the appropriate options (either `-cv` or `-cfv`; see shortened doc below) by calling `/home/scexao/src/software-main/bin/hwpsync <options>`:
+```
+    hwpsync <num> [-v] [-c] [-f] [-p <p>] [-d]
+Options:
+    <num>       Number of CHARIS frames per position
+    -v          Vampires PDI
+    -c          CHARIS PDI
+    -f          Fast PDI
+```
+
+In regards to `<num>`: the HWP can be rotated only every n-th CHARIS frame, which increases the Vampires and FPDI duty cycle. Keep it below 1 min though.
 
 
 
