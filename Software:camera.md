@@ -17,6 +17,11 @@ Such as `cam.set_tint()`, `cam.get_fps`, `cam.get_temperature()`. `cam.set_NDR()
 
 The most-regularly used functions of the `cam` object are directly *promoted* to the ipython shell namespace. For example, `get_tint()` is a direct shorthand to `cam.get_tint()`
 
+**This is really local control**, but it's been heavily (and conveniently) abused with ssh and tmux's send-keys to achieve remote control, such as:
+```bash
+ssh scexao@scexao5 "tmux send-keys -t glint_ctrl \"set_tint(0.3)\""
+```
+
 #### Pyro remotes
 <a name="sec_pyro"></a>
 
