@@ -15,7 +15,7 @@ Maybe we could try to maintain an organization that sets apart the concise and t
 
 Let me know in the comments, yo.
 
-Following bdawgs excellent idea, consistent emoji use throughout can be very meaningful! We could maintain an index if we have time.
+Following bdawg's excellent idea, consistent emoji use throughout can be very meaningful! We could maintain an index if we have time.
 
 - 🔧: Technical details.
 - 😎: Polarimetry
