@@ -25,6 +25,8 @@ This is a place for instructions, procedures, notes, and anything else needed to
 ### GLINT
 * [GLINT camera setup and logging](./GLINT:Camera-setup)
 
+### PDI
+* [CHARIS and FPDI observing note](./PDI:Observing-CHARIS-FPDI.md)
 
 ### Telemetry
 * [SCExAO Telemetry](./RTC:Telemetry)
