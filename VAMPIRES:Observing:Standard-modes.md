@@ -125,9 +125,9 @@ There are some other things you should have open and visible in addition to vCon
 * If you want to observe the main instrument control (i.e., `dm_displee`, `chuckcam`, ...) connect to the `scexao2` VNC server at `REDACTED:5901` (remember to use `-shared`!).
 
 
-
-<a name="sec_waitCHARIS"></a>
 ## Synchronising HWP with CHARIS / FPDI 😎
+<a name="sec_waitCHARIS"></a>
+
 Make sure **total cycle time of VAMPIRES is less than that of CHARIS**. VAMPIRES cycle time is the time taken to acquire a cube, rotate the HWP and write the data to disk. An estimate of the data acquisition time is just `t_int * n_frames` but you'll need to add extra time to allow for file saving etc - so test to be sure.
 
 Then check the `Wait for CHARIS` checkbox in the GUI. In this mode, it will:
@@ -138,7 +138,7 @@ Then check the `Wait for CHARIS` checkbox in the GUI. In this mode, it will:
 
 You must make sure that an instance of the scexao2 HWP daemon is running.
 - Locate (and then kill) an existing PDI daemon by running `pgrep -lf hwpsync` on scexao2.
-- Start one with the appropriate options (either `-cv` or `-cfv`; see shortened doc below) by calling `/home/scexao/src/software-main/bin/hwpsync <options>`:
+- Start one with the appropriate options (either `-cv` or `-cfv`; see shortened doc below) by calling `hwpsync <options>`:
 ```
     hwpsync <num> [-v] [-c] [-f] [-p <p>] [-d]
 Options:
