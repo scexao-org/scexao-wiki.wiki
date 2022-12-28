@@ -8,6 +8,19 @@ This wiki implementation on github is called "Gollum wiki".
 
 https://github.com/gollum/gollum/wiki
 
+
+## Organization suggestions
+
+Maybe we could try to maintain an organization that sets apart the concise and the extensive. What you're looking for in the middle of night, versus what you'd tell your grad students.
+
+Let me know in the comments, yo.
+
+Following bdawgs excellent idea, consistent emoji use throughout can be very meaningful! We could maintain an index if we have time.
+
+- 🔧: Technical details.
+- 😎: Polarimetry
+- 📷: Vampires single-camera mode.
+
 ## Links
 
 Please prefer relative syntax for links. Example taken from `Home.md`:
