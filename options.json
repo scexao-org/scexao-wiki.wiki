@@ -1,0 +1,27 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "Settings-and-common-commands.md",
+      "Configuring-and-running-the-AO-loop.md",
+      "Telemetry.md",
+      "VAMPIRES-Observing:--Standard-modes.md",
+      "VAMPIRES-Observing:-Halpha-SDI-mode.md",
+      "VAMPIRES-Pupil-viewing-camera.md",
+      "VAMPIRES-settings.md",
+      "VAMPIRES-Troubleshooting.md",
+      "GLINT-Camera-setup.md"
+    ]
+  },
+  "separator": ":",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
