@@ -32,6 +32,8 @@ rather than:
 * [Settings and common commands](https://github.com/scexao-org/scexao-wiki/wiki/Settings-and-common-commands)
 ```
 
+`.md` file extension should NOT appear in the links.
+
 ## Delimiter and file organization
 
 Keep files in the root folder. Name files such that `:` can be used as a folder-level delimiter.
