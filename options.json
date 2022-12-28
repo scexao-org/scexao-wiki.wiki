@@ -9,17 +9,18 @@
     "order": [
       "Home.md",
       "Settings-and-common-commands.md",
-      "Configuring-and-running-the-AO-loop.md",
-      "Telemetry.md",
-      "VAMPIRES-Observing:--Standard-modes.md",
-      "VAMPIRES-Observing:-Halpha-SDI-mode.md",
-      "VAMPIRES-Pupil-viewing-camera.md",
-      "VAMPIRES-settings.md",
-      "VAMPIRES-Troubleshooting.md",
-      "GLINT-Camera-setup.md"
+      "VAMPIRES:Observing:Halpha-SDI-mode.md",
+      "VAMPIRES:Observing:Standard-modes.md",
+      "VAMPIRES:Pupil-viewing-camera.md",
+      "VAMPIRES:Settings.md",
+      "VAMPIRES:Troubleshooting.md",
+      "RTC:Configuring-and-running-the-AO-loop.md",
+      "RTC:Telemetry.md",
+      "GLINT:Camera-setup.md",
+      "Editor:notes.md"
     ]
   },
-  "separator": ":",
+  "separator": ":-",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
