@@ -26,7 +26,7 @@ This is useful to generate the `_Sidebar.md`.
 
 ## _Sidebar
 
-I used a [node package](https://github.com/adriantanasa/github-wiki-sidebar) to generate and maintain [_Sidebar.md](./_Sidebar.md), from my local machine. To install the package:
+I used a [node package](https://www.npmjs.com/package/github-wiki-sidebar) to generate and maintain [_Sidebar.md](./_Sidebar.md), from my local machine. To install the package:
 ```bash
 npm install -g github-wiki-sidebar
 ```
