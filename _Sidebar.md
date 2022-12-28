@@ -7,6 +7,8 @@
     * [Pupil viewing camera](./VAMPIRES%3APupil-viewing-camera)
     * [Settings](./VAMPIRES%3ASettings)
     * [Troubleshooting](./VAMPIRES%3ATroubleshooting)
+  * PDI
+    * [Observing CHARIS FPDI](./PDI%3AObserving-CHARIS-FPDI)
   * RTC
     * [Configuring and running the AO loop](./RTC%3AConfiguring-and-running-the-AO-loop)
     * [Telemetry](./RTC%3ATelemetry)
