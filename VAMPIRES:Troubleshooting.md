@@ -30,6 +30,7 @@ lestat@sonne $ usb_reset.sh
 You may see some errors corresponding to individual devices, don't worry- this is what a successful output might look like
 
 ```
+Removing lock files
 0000:00:1a.0tee: /sys/bus/pci/drivers/xhci_hcd/unbind: No such device
 0000:00:1a.0tee: /sys/bus/pci/drivers/xhci_hcd/bind: No such device
 0000:00:1d.0tee: /sys/bus/pci/drivers/xhci_hcd/unbind: No such device
