@@ -21,17 +21,7 @@ scexao@scexao2 $ restartVampCameras
 
 ### 2. Reset USB locks
 
-First, we need to remove the lock files for the devices so they can be reset.
-
-> ⛔️ be diligent when issuing `rm` commands
-
-From `sonne`
-
-```bash
-lestat@sonne $ rm -f /var/lock/LCK*usb*
-```
-
-then call
+Call
 
 ```bash
 lestat@sonne $ usb_reset.sh
