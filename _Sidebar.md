@@ -16,6 +16,7 @@
     * [Camera setup](./GLINT%3ACamera-setup)
   * Software
     * [toolbox](./Software%3Atoolbox)
+    * [InfraTroubleshooting](./Software%3AInfraTroubleshooting)
     * [camera](./Software%3Acamera)
   * Contributor
     * [notes](./Contributor%3Anotes)
