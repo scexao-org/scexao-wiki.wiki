@@ -5,6 +5,7 @@
       * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
       * [Halpha SDI mode](./VAMPIRES%3AObserving%3AHalpha-SDI-mode)
       * [Standard modes](./VAMPIRES%3AObserving%3AStandard-modes)
+    * [Polarization cals](./VAMPIRES%3APolarization-Calibration)
     * [Pupil viewing camera](./VAMPIRES%3APupil-viewing-camera)
     * [Settings](./VAMPIRES%3ASettings)
     * [Troubleshooting](./VAMPIRES%3ATroubleshooting)
