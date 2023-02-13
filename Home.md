@@ -16,6 +16,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * ...
 
 ### VAMPIRES
+* [VAMPIRES Observing: Calibrations](./VAMPIRES:Observing:Calibrations)
 * [VAMPIRES Observing: Standard-modes](./VAMPIRES:Observing:Standard-modes)
 * [VAMPIRES Observing: Halpha-SDI-mode](./VAMPIRES:Observing:Halpha-SDI-mode)
 * [Settings and common commands](./VAMPIRES:Settings)
