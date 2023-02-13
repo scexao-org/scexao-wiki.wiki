@@ -30,7 +30,11 @@ Insert the linear polarizer using the WPU on garde
 
 ### 2. Run automated procedure
 
-There is an automated function `Run AO188 HWP Cal` inside vControl which iterates through image rotator and HWP angle combinations. You will have to manually execute it for each filter you want to test. You set the data type to "FLAT". You will be prompted to make sure the polarizer is in and you can see the estimated time without overheads to image each rotator and HWP position with the current exposure settings.
+There is an automated function `Run AO188 HWP Cal` inside vControl which iterates through image rotator and HWP angle combinations. 
+
+![Screen Shot 2023-02-13 at 01 05 09](https://user-images.githubusercontent.com/14099459/218441594-e94f4f1f-e513-4c70-86e2-529f6e1a2dc1.png)
+
+You will have to manually execute it for each filter you want to test. You set the data type to "FLAT". You will be prompted to make sure the polarizer is in and you can see the estimated time without overheads to image each rotator and HWP position with the current exposure settings.
 
 > ⛔️ **Abort**
 >
