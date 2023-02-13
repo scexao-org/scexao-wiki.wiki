@@ -19,7 +19,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [VAMPIRES Observing: Calibrations](./VAMPIRES:Observing:Calibrations)
 * [VAMPIRES Observing: Standard-modes](./VAMPIRES:Observing:Standard-modes)
 * [VAMPIRES Observing: Halpha-SDI-mode](./VAMPIRES:Observing:Halpha-SDI-mode)
-* [VAMPIRES Polarization Calibration](./VAMPIRES:Polarization-Calibartion)
+* [VAMPIRES Polarization Calibration](./VAMPIRES:Polarization-Calibration)
 * [Settings and common commands](./VAMPIRES:Settings)
 * [VAMPIRES Pupil viewing camera](./VAMPIRES:Pupil-viewing-camera)
 * [Troubleshooting VAMPIRES](./VAMPIRES:Troubleshooting)
