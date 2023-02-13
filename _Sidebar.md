@@ -2,6 +2,7 @@
   * [Settings and common commands](./Settings-and-common-commands)
   * VAMPIRES
     * Observing
+      * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
       * [Halpha SDI mode](./VAMPIRES%3AObserving%3AHalpha-SDI-mode)
       * [Standard modes](./VAMPIRES%3AObserving%3AStandard-modes)
     * [Pupil viewing camera](./VAMPIRES%3APupil-viewing-camera)
