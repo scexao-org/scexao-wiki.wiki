@@ -2,33 +2,39 @@
 
 ❓ TODO: Should we Gen2 archive these cals?
 
+## AO188 HWP and Image Rotator Calibrations
+
 When a PDI run is done on VAMPIRES an associated set of Mueller matrix calibration data should be taken using the AO188 flat lamp. This ensures accurate correction of the instrumental polarization and crosstalk.
 
 To perform PDI calibrations, VAMPIRES must be behind AO188 and an operator or day-crew member must be at the summit to enable the AO188 calibration source. The total time to take calibration data for all filters is 2.5 - 3 hours.
 
 > 🤝 **FastPDI**
 > 
-> These calibrations are valuable for FastPDI, too. Consider coordinating with Kudo-san for FastPDI or attempting yourself, since you can archive FastPDI in the background of VAMPIRES with HWP sync without too much hassle.
+> These calibrations are valuable for FastPDI, too. Consider coordinating with Kudo-san for FastPDI or attempting yourself, since you can archive FastPDI in the background of VAMPIRES without too much hassle.
 
-## Setup
+### Setup
 
-Ahead of time decide which HWP angles and image rotator angles you want to test. For now, these must be hand-written inside vControl- talk to Miles or Barnaby for help. Set up the AO188 flat lamp at a higher amplitude, typically 2.4 amps. Test the exposure settings- you'll want to keep the exposure time between 10 and 100 ms.
+Ahead of time decide which HWP angles and image rotator angles you want to test. For now, these must be hand-written inside vControl- talk to Miles or Barnaby for help. Set up the AO188 flat lamp at a higher amplitude, typically 2.6 amps. Test the exposure settings- you'll want to keep the exposure time between 10 and 100 ms.
 
-### Flats
+#### Calibration data
 
-Take a series of PDI flats by setting the HWP to continuous rotation and executing a HWP series combine the output cubes to average the effects of instrumental polarization in the flat frames. After this is done you can stop the continuous rotation of the HWP.
+Take darks for the exposure settings used for each filter, at least one for each EM gain level. This can be done after the cal source is removed. You can take flats with the polarizer removed, or you can create a master flat from a set of flats from different HWP angles.
 
-### Darks
+### Procedure
 
-Take darks for the exposure settings found above, can be done after the cal source is removed.
+#### 1. Insert the polarizer
 
-## Procedure
+Insert the linear polarizer using the WPU on garde- use `Select Operation > Move In` and then `Move / Exec`
+<img width="778" alt="image" src="https://user-images.githubusercontent.com/14099459/220768191-a5e38c8a-9fce-4dc7-82c3-8697ac0ee181.png">
 
-### 1. Insert the polarizer
+#### 2. Insert the HWP
 
-Insert the linear polarizer using the WPU on garde
+From the same WPU dialog as the polarizer, insert the HWP stage- `Select Operation > Move In` and then `Move / Exec`
 
-### 2. Run automated procedure
+<img width="772" alt="Screen Shot 2023-02-22 at 11 55 20" src="https://user-images.githubusercontent.com/14099459/220768500-ec727181-c1d6-4563-b6f4-23baa3c95879.png">
+
+
+#### 3. Run automated procedure
 
 There is an automated function `Run AO188 HWP Cal` inside vControl which iterates through image rotator and HWP angle combinations. 
 
@@ -39,3 +45,8 @@ You will have to manually execute it for each filter you want to test. You set t
 > ⛔️ **Abort**
 >
 > If you need to abort, press "abort" and all loops will stop. If you start the cal again, it will start from the beginning of all the image rotator and HWP angle combinations.
+
+
+## SCExAO QWP Calibrations
+
+To be written!
