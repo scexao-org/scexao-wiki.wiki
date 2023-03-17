@@ -26,6 +26,17 @@ All is good now.
 
 #### Long term fixes?
 
-- Put scexao3 on a UPS.
+- Put scexao3 on a UPS. *Done 03/2023*.
 - Move the redis DB on another server
 - Put `cc-rightafterboot` in a reboot cronjob.
+
+## Restarting scxkw daemons
+
+Ensure the following processes are running
+- scexao2 daemons: `ssh sc2`; `tmux a -t scxkw`. 2 tabs.
+  - `scxkw-daemon-all select --fits --csvwr --status` (Write fits headers; write gen2+scexao DB log; forward Redis to ScexaoStatus display).
+  - `scxkw-charis-header-server` (Answers CHARIS requests for FITS headers).
+- scexao6 daemons: `ssh sc6`; `tmux a -t scxkw`. 3 tabs.
+  - `scxkw-daemon-all select --fits --csvwr --pull --push` (Write fits headers; write gen2+scexao DB log; Gen2 -> scexao redis; scexao redis -> Gen2).
+  - `scxkw-daemon-all select --archiveid --fpack` (Request frame IDs for new archivable data; compress said data).
+  - `scxkw-rung2cam` (Gen2 g2cam daemon).
