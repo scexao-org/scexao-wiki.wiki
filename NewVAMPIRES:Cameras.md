@@ -40,17 +40,26 @@ To set the camera exposure time
 
 > ⛔️ This does not exist yet
 
-```python
+```
 vampires tint <tint>
 ```
 
-> 💡 Tip: Automatic readout mode
-> 
+> 🤯 **Pro-tip: Automatic exposure time calculation**
+>
+> If you have a desired average signal in ADU or electrons you can quickly estimate the required integration time with 
+
+```
+vampires get-tint <adu>
+vampires get-tint -e <e>
+```
+
+> 💡 **Tip: Automatic readout mode**
+>
 > The slow readout mode offers uncompromised read noise at the cost of slower frame rates, but we recommend switching to it whenever your exposure times cross the threshold for the maximum slow-mode frame rate. This is ~30ms in SINGLE or MBI-REDUCED modes, and is ~60ms in MBI mode.
 
 > ⛔️ This does not exist yet
 
-```python
+```
 vampires tint <tint> --auto
 ```
 
