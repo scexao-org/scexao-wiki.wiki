@@ -2,13 +2,53 @@
 
 Procedures for VAMPIRES observations.
 
+**Observation Modes**
+
+The following observation types are supported with VAMPIRES
+* Single-camera imaging
+* Dual-camera imaging
+* Dual-camera spectral differential imaging
+* (🔭 WFS-mode only): Dual-camera phase-diversity imaging
+
+**Observation Techniques**
+
+The following techniques can be used with a variety of the above observing modes
+* Coronagraphy
+    * Suite of four classic Lyot coronagraphs
+* Polarimetric differential imaging
+    * Only 🧪 experimentally available with spectral differential observations
+* (🧪 Experimental) Multi-band imaging
+    * Use dichroics to image four fields simultaneously
+    * Not compatible with spectral differential imaging
+* Sparse aperture masking
+    * Not compatible with coronagraph
+* (🧪 Experimental): Pupil imaging
+    * not compatible with multi-band imaging
+
 ## Single-cam Imaging
+
+In this mode, the beamsplitter is removed allowing 100% of the light to fall onto camera 1.
 
 ## Dual-cam Imaging
 
+In this mode, a non-polarizing beamsplitter splits the light 50/50 between camera 1 and camera 2. 
+
 ## 😎 Polarimetric Differential Imaging
+
+In this mode, a polarizing beamsplitter transmits horizontally polarized light to camera 1 and reflects vertically polarized light to camera 2. For fast exposure times (tint < UNKNOWN s), an FLC will modulate every exposure synchronously with the two cameras.
 
 ## 🏳️‍🌈 Spectral Differential Imaging
 
+In this mode, the non-polarizing beamsplitter is combined with the differential spectral filters, either the H-alpha/Continuum pair or the SII/Continuum pair. The differential filters are swapped between consecutive image cubes to allow double-differential analysis.
+
+## (🧪 Experimental) 🏳️‍🌈 Polarimetric-spectral Differential Imaging
+
+In this mode, a polarizing beamsplitter is combined with the differential spectral filters, in addition to the FLC for fast exposures.
+
 ## Sparse Aperture Masking
 
+In this mode, an aperture mask is placed in the pupil plane to measure interferometric visibilites.
+
+## Coronagraphy
+
+VAMPIRES has four classic Lyot coronagraphs comprising a focal plane mask and Lyot stop.
