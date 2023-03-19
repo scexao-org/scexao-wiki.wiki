@@ -92,6 +92,10 @@ TODO
 
 ## Advanced Calibrations
 
+### Focus Measurements
+
+On-sky focus curves calibrate the _offset_ between the internal source focus and the on-sky focus. Assuming the standard pre-observing focusing is achieved using the internal source, we hope this offset is stable and requires minimal on-sky time.
+
 ### Detecter Calibration
 
 Until stability can be measured, frequent photon transfer calibration simultaneously monitors the sensors for systematic defects as well as the detector gain, read noise, and dark current. The latter will be used to monitor changes over time and can be used for improved exposure time calculations. Photon transfer curves can be taken in two parts: at any time in any configuration, a dark measurement can be taken with long exposures, then the traditional photon transfer curve must be taken when behind AO188 with its flat lamp, which requires summit access.
@@ -109,5 +113,9 @@ TODO
 The detector properties can be measured from the histograms of low-signal inputs, where a comb of Poisson peaks is convolved with the read noise. This is much easier to achieve in the slow readout mode, with its 0.25 e- RMS read noise. For this measurement, the electron quanta (number of input electrons) should be close to ~1-5 e-, which corresponds to 210 - 250 ADU (with 200 ADU bias value included). TODO
 
 ### 😎 Telescope Diattenuation Calibration
+
+TODO
+
+### Zero-point Measurements
 
 TODO
