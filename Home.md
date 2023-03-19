@@ -24,6 +24,12 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [VAMPIRES Pupil viewing camera](./VAMPIRES:Pupil-viewing-camera)
 * [Troubleshooting VAMPIRES](./VAMPIRES:Troubleshooting)
 
+### 🚧: New VAMPIRES
+These are mostly just stubs for Miles to work on later
+* [Camera Control Procedure](./NewVAMPIRES:Cameras)
+* [Device Control Procedure](./NewVAMPIRES:Devices)
+* [Calibration procedures](./NewVAMPIRES:Calibrations)
+
 ### GLINT
 * [GLINT camera setup and logging](./GLINT:Camera-setup)
 
