@@ -29,6 +29,7 @@ These are mostly just stubs for Miles to work on later
 * [Camera Control Procedure](./NewVAMPIRES:Cameras)
 * [Device Control Procedure](./NewVAMPIRES:Devices)
 * [Calibration procedures](./NewVAMPIRES:Calibrations)
+* [Observing procedures](./NewVAMPIRES:Observing)
 
 ### GLINT
 * [GLINT camera setup and logging](./GLINT:Camera-setup)
