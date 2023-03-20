@@ -69,3 +69,96 @@ $ jobs # FYI again
 [1]+  Running                 chuckcam &
 ```
 And now this is equivalent to if I had not forgotten the `&` in the first place!
+
+
+## SSH, hosts, keys, and git.
+
+### Hosts
+
+You can use the `/etc/hosts` file to let your system know about IP aliases
+
+e.g., mine and the scexao computers contain a number of lines (IP redacted) such as:
+```bash
+X.Y.Z.T sc6 scexao6 scexaoRTC scexaoPROC
+```
+
+Then, network related commands will resolve those names, and this enables e.g.
+```bash
+ping sc6
+```
+instead of 
+```bash
+ping X.Y.Z.T
+```
+
+### SSH
+
+Furthermore, you can configure you `$HOME/.ssh/config` to know the appropriate logins and options for ssh. E.g.:
+```bash
+Host sc6
+	Hostname X.Y.Z.T # Or just sc6, since it will resolve from /etc/hosts
+	User scexao
+```
+
+Now, `ssh sc6` has become a shorthand for `ssh scexao@X.Y.Z.T`
+
+You can also add options in `.ssh/config`:
+```bash
+ForwardX11     no
+```
+will always add `-X` by default to all your ssh connections.
+
+**Passwordless**
+
+You can configure and generate SSH keys and register them on the remote server. No more password prompts.
+
+### SSH ForwardAgent
+
+Now, the ssh config option `ForwardAgent yes` is particularly useful. You forward your identity *from* your laptop/host into your SSH session.
+Basically, in your SSH session terminal, every *other* computer will behave as if you're your laptop, not the server.
+
+This is useful to configure bounces. Assuming you've set passwordless login to hosts `A` and `B`. But A and B don't know each other yet.
+```bash
+# No ForwardAgent
+laptop $> ssh A # passwordless
+A $> ssh B # B doesn't know the keys from A. Password prompt
+```
+But with `ForwardAgent`:
+```bash
+# No ForwardAgent
+laptop $> ssh A # passwordless
+A $> ssh B # you're now using the keys from laptop to connect to B. B knows these keys. Passwordless.
+```
+
+**Very useful for github** for private repositories.
+Alice and Bob work on a SCExAO server, using a private github repo.
+Alice does the initial clone on server `scexao`, using her agent.
+```bash
+alice_laptop $> ssh scexao
+scexao $> git clone git@github.com/scexao-org/private-stuff # All good; this works because Alice has registered the SSH key from *her laptop* on her github account. Not the key from server scexao.
+scexao $> cd private-stuff
+scexao $> git pull # All good
+```
+Bob comes in to work on this. No ForwardAgent:
+```bash
+bob_laptop $> ssh scexao
+scexao $> cd private-stuff
+scexao $> git pull # Rejected: git looks at the SSH keys registered by everyone permitted with private-stuff. The server keys from scexao are not here.
+```
+With ForwardAgent
+```bash
+bob_laptop $> ssh scexao
+scexao $> cd private-stuff
+scexao $> git pull # Approved: Bob has his laptop's SSH keys linked into his github account AND Bob has permissions to this repository.
+```
+
+
+**CAVEAT**
+Unexpected behavior sometimes happens, because you will *NOT* have your laptop's agent in VNC terminals. Nor in tmuxes.
+So if you're expecting passwordless because it does passwordless *for you normally*, that may not be the case.
+
+One way to check: don't forward your agent this one time:
+```bash
+alice_laptop $> ssh -oForwardAgent=no scexao
+```
+and now you can check the expected behavion in tmux/VNC sessions.
