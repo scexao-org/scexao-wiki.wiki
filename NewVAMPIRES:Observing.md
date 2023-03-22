@@ -41,7 +41,7 @@ In this mode, a polarizing beamsplitter transmits horizontally polarized light t
 
 In this mode, the non-polarizing beamsplitter is combined with the differential spectral filters, either the H-alpha/Continuum pair or the SII/Continuum pair. The differential filters are swapped between consecutive image cubes to allow double-differential analysis.
 
-## (🧪 Experimental) 🏳️‍🌈 Polarimetric-spectral Differential Imaging
+## (🧪 Experimental) 🏳️‍🌈 Polarimetric-Spectral Differential Imaging
 
 In this mode, a polarizing beamsplitter is combined with the differential spectral filters, in addition to the FLC for fast exposures.
 
@@ -51,4 +51,21 @@ In this mode, an aperture mask is placed in the pupil plane to measure interfero
 
 ## Coronagraphy
 
-VAMPIRES has four classic Lyot coronagraphs comprising a focal plane mask and Lyot stop.
+VAMPIRES has four classic Lyot coronagraphs comprising a focal plane mask and Lyot stop. The four masks are
+
+| Name | IWA (mas) | Pupil Stop | 5σ contrast at 0.1" | 5σ contrast at 1" | Notes |
+| - | - | - | - | - | - |
+| CLC2 | 36 | LyotStop | | | |
+| CLC3 | 55 | LyotStop | | | Recommended for PDI |
+| CLC5 | 92 | LyotStop | | | Recommended for most observations |
+| CLC7 | 129 | LyotStop | | | |
+
+To insert a coronagraph use the `vampires_fieldstop` command
+
+```
+vampires_fieldstop clc3
+```
+
+### Fine adjustment to position
+
+TODO
