@@ -1,25 +1,30 @@
   * [Home](./Home)
   * [Settings and common commands](./Settings-and-common-commands)
+  * GLINT
+    * [Camera setup](./GLINT%3ACamera-setup)
   * VAMPIRES
     * Observing
       * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
       * [Halpha SDI mode](./VAMPIRES%3AObserving%3AHalpha-SDI-mode)
       * [Standard modes](./VAMPIRES%3AObserving%3AStandard-modes)
-    * [Polarization calibration](./VAMPIRES%3APolarization-Calibration)
+    * [Polarization Calibration](./VAMPIRES%3APolarization-Calibration)
     * [Pupil viewing camera](./VAMPIRES%3APupil-viewing-camera)
     * [Settings](./VAMPIRES%3ASettings)
     * [Troubleshooting](./VAMPIRES%3ATroubleshooting)
+  * NewVAMPIRES
+    * [Calibrations](./NewVAMPIRES%3ACalibrations)
+    * [Cameras](./NewVAMPIRES%3ACameras)
+    * [Devices](./NewVAMPIRES%3ADevices)
+    * [Observing](./NewVAMPIRES%3AObserving)
   * PDI
     * [Observing CHARIS FPDI](./PDI%3AObserving-CHARIS-FPDI)
   * RTC
     * [Configuring and running the AO loop](./RTC%3AConfiguring-and-running-the-AO-loop)
     * [Telemetry](./RTC%3ATelemetry)
-  * GLINT
-    * [Camera setup](./GLINT%3ACamera-setup)
   * Software
+    * [camera](./Software%3Acamera)
     * [toolbox](./Software%3Atoolbox)
     * [InfraTroubleshooting](./Software%3AInfraTroubleshooting)
-    * [camera](./Software%3Acamera)
   * Contributor
     * [notes](./Contributor%3Anotes)
 
