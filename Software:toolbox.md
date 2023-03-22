@@ -14,7 +14,28 @@ See below in [#jobs](#sec_jobs)
 ## tmux
 <a name="sec_tmux"></a>
 
-## Jobs.
+Tmux (terminal multiplexer) is a persistent, virtual terminal. That means it's stays there even if you quit your actual terminal to go do something else. Just like `screen`, but better.
+
+Remember the `Ctrl+b`, that's the magic key that lets you talk to the tmux engine rather than the terminal inside of it.
+
+#### Basic useful commands:
+
+```bash
+$> tmux new -s <session_name> # Creates a new session called session_name
+$> tmux ls # List all tmux sessions on the machine
+$> tmux a -t <session_name> # Attaches session <session_name> into your terminal
+```
+
+- `Ctrl+b, d` detaches a tmux session
+- `Ctrl+b, s` lets you browse tmux sessions
+- `Ctrl+b, |` splits current session in two *panes* side-by-side. You can split panes further. With panes, you can have many virtual terminals inside a single tmux session.
+- `Ctrl+b, -` same, up and down.
+- `Ctrl+b, arrows keys` lets you navigate between the panes in case the mouse doesn't do it.
+
+More info: [tmux for dummies (youtube)](https://www.youtube.com/watch?v=Yl7NFenTgIo) [tmux cheat sheet](https://tmuxcheatsheet.com/).
+
+
+## Jobs
 <a name="sec_jobs"></a>
 
 Jobs are background tasks that run in any terminal. A terminal has 1 foreground task but can have many background tasks running.
