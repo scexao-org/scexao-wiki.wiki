@@ -112,6 +112,12 @@ TODO
 
 The detector properties can be measured from the histograms of low-signal inputs, where a comb of Poisson peaks is convolved with the read noise. This is much easier to achieve in the slow readout mode, with its 0.25 e- RMS read noise. For this measurement, the electron quanta (number of input electrons) should be close to ~1-5 e-, which corresponds to 210 - 250 ADU (with 200 ADU bias value included). TODO
 
+### 😎 FLC Orientation Calibration
+
+TODO
+
+Basically put a linear polarizer in front of the FLC position (e.g., between FIRST pickoff and collimating lens). Without the FLC, determine LP axis by rotating and minimizing signal on one of the cameras. Then, orient LP to maximize light on camera 1. After that, place FLC in beam in relaxed state. Rotate in tube while keeping the light on camera 1 maximized. Verify with FLC switching that light appears to modulate between cameras.
+
 ### 😎 Telescope Diattenuation Calibration
 
 TODO
