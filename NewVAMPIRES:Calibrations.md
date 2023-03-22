@@ -78,6 +78,14 @@ which automatically sets the acquisition time, sets the filter, and saves with t
 
 ## Monthly/Per-run Calibrations
 
+### Focus Measurements
+
+Whenever there are significant optical changes, cranings, or otherwise before each observing run a focus measurement should be made. The automated parts of focusing perform the following:
+1. Set the absolute focus stage using the camera 2 image
+2. Fix the absolute focus stage and measure the camera 1 focus using the camera focus stage.
+
+Assuming an F-ratio of F/21.3 the amount of distance to defocus ± λ/10 is 0.23 - 0.28 mm, so you shouldn't need better precision than ~0.2 mm on focus sweeps.
+
 ### 😎 Polarimetric Calibrations
 
 Polarimetric calibrations should be taken close to PDI runs or when significant changes occur to the optics between AO188 and VAMPIRES. These calibrations can be done using the AO188 flat lamp and WPU, which requires summit access and, of course, access to AO188.
