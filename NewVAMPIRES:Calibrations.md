@@ -155,6 +155,7 @@ Then, measure the flux in this data as a function of field stop position. Using 
 
 The Lyot stop geometric throughput is measured via the ratio of light transmitted by an unobscured aperture (i.e., the SCExAO pupil) versus the Lyot stop. This can be done using the internal source in any filter as long as there is access to a pupil-viewing mode. If you are using the reflected pupil beam (LOWFS beam), you can measure the flux from the `mirror` in the pupil wheel versus the Lyot stop. The throughput is `(1 - lyot_flux) / mirror_flux` (because we are measuring the _rejected_ light). If you are using a pupil-imaging lens, compare the flux between an unobscured beam and the Lyot stop, using `lyot_flux / open_flux` for the throughput.
 
+![Screen Shot 2023-03-27 at 22 21 18](https://user-images.githubusercontent.com/14099459/228174682-5c825d51-4167-482c-98b5-3cb0b186113d.png)
 
 ### Sparse Aperture Mask Throughputs
 
