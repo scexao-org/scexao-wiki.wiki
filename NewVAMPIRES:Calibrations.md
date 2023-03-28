@@ -100,6 +100,8 @@ TODO
 
 ## Advanced Calibrations
 
+These calibrations are highly specialized and/or should only need to be done once.
+
 ### Focus Measurements
 
 On-sky focus curves calibrate the _offset_ between the internal source focus and the on-sky focus. Assuming the standard pre-observing focusing is achieved using the internal source, we hope this offset is stable and requires minimal on-sky time.
