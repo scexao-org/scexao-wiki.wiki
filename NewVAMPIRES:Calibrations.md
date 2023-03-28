@@ -133,3 +133,27 @@ TODO
 ### Zero-point Measurements
 
 TODO
+
+### Coronagraph Measurements
+
+The visible Lyot coronagraph has a few measurements that only need to be calibrated once, such as the IWA or Lyot throughput.
+
+#### Inner Working Angle / Throughput
+
+The inner working angle (IWA) can be measured by offsetting the focal plane mask stage and measuring the relative throughput of calibration source. This can be done in any filter.
+1. Start by finding exposure settings so the source is not saturating
+2. For each focal plane mask (CLC2, CLC3, CLC5, and CLC7)
+    a. Center the focal plane mask behind the source and record the center
+    b. Offset the mask to the left/right or up/down so the star is PSF is fully exposed
+    c. Step with the field stop stage and form a trace across the focal plane mask. The actual mask sizes are ~40 - 140 um, so adjust your step sizes accordingly. We recommend tracing all the way across the mask so both edges can be seen, letting you estimate the IWA from the diameter. 
+
+Then, measure the flux in this data as a function of field stop position. Using a matched filter can help alleviate the truncation of the PSF by the windowing.  Interpolate the flux curve to find estimate the IWA as the point with 50% throughput. 
+
+#### Lyot stop throughput
+
+The Lyot stop geometric throughput is measured via the ratio of light transmitted by an unobscured aperture (i.e., the SCExAO pupil) versus the Lyot stop. This can be done using the internal source in any filter as long as there is access to a pupil-viewing mode. If you are using the reflected pupil beam (LOWFS beam), you can measure the flux from the `mirror` in the pupil wheel versus the Lyot stop. The throughput is `(1 - lyot_flux) / (1 - mirror_flux)` (because we are measuring the _rejected_ light). If you are using a pupil-imaging lens, compare the flux between an unobscured beam and the Lyot stop, using `lyot_flux / open_flux` for the throughput.
+
+
+### Sparse Aperture Mask Throughputs
+
+For each of the aperture masks, the relative throughput can be measured as long as there is access to a pupil-viewing mode. The procedure is the same as for the [Lyot stop throughput](https://github.com/scexao-org/scexao-wiki/wiki/NewVAMPIRES:Calibrations#lyot-stop-throughput).
