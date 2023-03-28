@@ -16,6 +16,7 @@ The following techniques can be used with a variety of the above observing modes
 * Coronagraphy
     * Suite of four classic Lyot coronagraphs
 * Polarimetric differential imaging
+    * Exposures shorter than 1s can use an FLC which switches every frame
     * Only 🧪 experimentally available with spectral differential observations
 * (🧪 Experimental) Multi-band imaging
     * Use dichroics to image four fields simultaneously
@@ -36,6 +37,10 @@ In this mode, a non-polarizing beamsplitter splits the light 50/50 between camer
 ## 😎 Polarimetric Differential Imaging
 
 In this mode, a polarizing beamsplitter transmits horizontally polarized light to camera 1 and reflects vertically polarized light to camera 2. For fast exposure times (tint < 1 s), an FLC will modulate every exposure synchronously with the two cameras.
+
+> 🤯 Automatic FLC usage (⛔️ THIS DOES NOT EXIST YET)
+> 
+> The acquisition timing controller automatically disables triggering of the FLC for long exposures. If you aren't sure if the FLC is in use, check the `U_FLCON` header.
 
 ## 🏳️‍🌈 Spectral Differential Imaging
 
