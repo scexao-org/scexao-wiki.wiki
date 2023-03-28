@@ -145,9 +145,9 @@ The visible Lyot coronagraph has a few measurements that only need to be calibra
 The inner working angle (IWA) can be measured by offsetting the focal plane mask stage and measuring the relative throughput of calibration source. This can be done in any filter.
 1. Start by finding exposure settings so the source is not saturating
 2. For each focal plane mask (CLC2, CLC3, CLC5, and CLC7)
-    a. Center the focal plane mask behind the source and record the center
-    b. Offset the mask to the left/right or up/down so the star is PSF is fully exposed
-    c. Step with the field stop stage and form a trace across the focal plane mask. The actual mask sizes are ~40 - 140 um, so adjust your step sizes accordingly. We recommend tracing all the way across the mask so both edges can be seen, letting you estimate the IWA from the diameter. 
+    1. Center the focal plane mask behind the source and record the center
+    2. Offset the mask to the left/right or up/down so the star is PSF is fully exposed
+    3. Step with the field stop stage and form a trace across the focal plane mask. The actual mask sizes are ~40 - 140 um, so adjust your step sizes accordingly. We recommend tracing all the way across the mask so both edges can be seen, letting you estimate the IWA from the diameter. 
 
 Then, measure the flux in this data as a function of field stop position. Using a matched filter can help alleviate the truncation of the PSF by the windowing.  Interpolate the flux curve to find estimate the IWA as the point with 50% throughput. 
 
