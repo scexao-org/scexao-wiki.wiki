@@ -92,17 +92,24 @@ Field stop commands are run on `scexao2`. The recommended way to control the fie
 
 ### Camera Focus
 
-There are two focusing commands, one controls the absolute focus by moving the objective lens assembly, the other controls the differential focus between cam1 and cam2.
+There are two focusing commands, one controls the absolute focus by moving the objective lens assembly, the other controls the differential focus between cam1 and cam2 by moving cam1.
 
-> ‼️ DO NOT MESS WITH THE DIFFERENTIAL FOCUS (expert mode only)
-
-to change the absolute focus, you can either use the interface within `vControl` ("Steer Im/Pup" and use the `Abs+` and `Abs-` buttons/text field) or you can use the `conex` command directly (device 5)
+to change the focus, you can either use the interface within `vControl` ("Steer Im/Pup" and use the `Abs+` and `Abs-` buttons/text field) or you can use the `vampires_*focus` commands
 
 ```bash
-lestat@sonne $ conex 5 <command>
+vampires_focus <command>
+vampires_camfocus <command>
 ```
-For example, to change the focus to 16 mm
+For example, to change the absolute focus to 16 mm
 
 ```bash
-lestat@sonne $ conex 5 pa 16
+vampires_focus goto 16
 ```
+
+Right now, the nominal focii are
+| param | value | unit |
+| - | - | - |
+| focus | 9.11 | mm |
+| focus (coro) | | mm |
+| camfocus | 9.92 | mm |
+| | 376000 | step |
