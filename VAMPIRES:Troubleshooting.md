@@ -2,7 +2,7 @@
 
 > The beast *can* be tamed <br/> - B. Norris
 
-## Cameras do not respond after `Start Video`
+## Cameras do not respond after "Start Video"
 
 To fix this issue try restarting `vControl`. 
 1. Press "Stop Video" and "Exit" if `vControl` is responding
