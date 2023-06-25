@@ -1,4 +1,4 @@
-The visible pyramid AO loop is controlled on `scexao6`/`scexaoRTC`.
+The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer.
 
 
 # Initializing the loop
