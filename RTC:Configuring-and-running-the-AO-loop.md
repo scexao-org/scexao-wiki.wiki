@@ -2,21 +2,37 @@ The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` compute
 The loop name is vpyr, and loop number is 7.
 
 Conventions:
-ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
-RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
+- ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
+- RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
 
 # Initializing the loop processes
 
+The loop will be controlled from two separate TUIs:
+- milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
+- aolconf, running from /home/scexao/AOloop/AOloop0
+Note that you should not need to interact with the milk-fpsCTRL within the tmux session. You can start your own milk-fpsCTRL instance for manual control.
 
 
+To start processes, from ROOTDIR, run :
 ```
-$ milk-fpsCTRL
+$ cacao-setup vispr
 ```
 
-From `fpsCTRL` you should see a list of processes and tasks. The right PID column will be green if the process is running. You should see two processes running already: 
+From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID column will be green if the process is running.
 
-* `acquWFS-0` - ocam acquisition process
-* `DMch2disp-00` - DM combinator process
+
+
+# Taking a dark
+
+Block the light and run:
+```
+$ cacao-aorun-005-takedark -n 10000
+```
+
+
+
+
+
 
 To initialize the DM loop start the following processes (by pressing `R` on the keyboard)
 
