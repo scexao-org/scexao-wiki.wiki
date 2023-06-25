@@ -1,9 +1,13 @@
-The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer.
+The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer, and is running from the directory /home/scexao/AOloop.
+The loop name is vpyr, and loop number is 7.
+
+Conventions:
+ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
+RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
+
+# Initializing the loop processes
 
 
-# Initializing the loop
-
-First, start the function parameter structure (FPS) control
 
 ```
 $ milk-fpsCTRL
