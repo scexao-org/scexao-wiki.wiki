@@ -35,6 +35,9 @@ $ cacao-aorun-005-takedark -n 10000
 
 From then onward, follow instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf)
 
+Run steps up to (including) 070.
+
+
 
 # Operating/tuning the loop
 
