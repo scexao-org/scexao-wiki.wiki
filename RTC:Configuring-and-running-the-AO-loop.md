@@ -10,6 +10,7 @@ Conventions:
 The loop will be controlled from two separate TUIs:
 - milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
 - aolconf, running from /home/scexao/AOloop/AOloop0
+
 Note that you should not need to interact with the milk-fpsCTRL within the tmux session. You can start your own milk-fpsCTRL instance for manual control.
 
 
@@ -21,17 +22,21 @@ $ cacao-setup vispr
 From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID column will be green if the process is running.
 
 
+# Running the loop
 
-# Taking a dark
+## Taking a dark
 
 Block the light and run:
 ```
 $ cacao-aorun-005-takedark -n 10000
 ```
 
+## Calibrations
+
+From then onward, follow instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf)
 
 
-
+# Operating/tuning the loop
 
 
 To initialize the DM loop start the following processes (by pressing `R` on the keyboard)
