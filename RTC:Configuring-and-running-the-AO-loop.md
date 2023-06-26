@@ -23,20 +23,14 @@ From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID 
 
 
 # Running the loop
+
+Loop is controlled from a single VNC screen. The recommended layout is showed below.
 ![Screenshot from 2023-06-26 12-47-47](https://github.com/scexao-org/scexao-wiki/assets/5598733/ef0f292a-a0ea-4ddc-9f29-6702c3ca7e3e)
 
-## Taking a dark
 
-Block the light and run:
-```
-$ cacao-aorun-005-takedark -n 10000
-```
+# Calibration and setup
 
-## Calibrations
-
-From then onward, follow instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf)
-
-Run steps up to (including) 070.
+Follow the instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf), up to and including step 070.
 
 
 
