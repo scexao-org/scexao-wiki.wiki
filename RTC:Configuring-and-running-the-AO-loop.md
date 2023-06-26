@@ -23,6 +23,7 @@ From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID 
 
 
 # Running the loop
+![Screenshot from 2023-06-26 12-47-47](https://github.com/scexao-org/scexao-wiki/assets/5598733/ef0f292a-a0ea-4ddc-9f29-6702c3ca7e3e)
 
 ## Taking a dark
 
