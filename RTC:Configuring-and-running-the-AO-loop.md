@@ -7,6 +7,8 @@ Conventions:
 
 # Initializing the loop processes
 
+Skip this section is the loop is already set up. Initialization should only be needed after a computer reboot.
+
 The loop will be controlled from two separate TUIs:
 - milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
 - aolconf, running from /home/scexao/AOloop/AOloop0
@@ -25,28 +27,50 @@ From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID 
 # Running the loop
 
 Loop is controlled from a single VNC screen. The recommended layout is showed below.
+
 ![Screenshot from 2023-06-26 12-47-47](https://github.com/scexao-org/scexao-wiki/assets/5598733/ef0f292a-a0ea-4ddc-9f29-6702c3ca7e3e)
 
 
 # Calibration and setup
 
-Follow the instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf), up to and including step 070.
+Follow the instructions on cacao [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf), from steps 3 to step 7 (included). Note, on step 3, that you need to block the optical beam during the WFS dark acquisition.
 
+The cacao-aorun commands should be run from the ROOTDIR directory. Within the VNC control screen, you can use the terminal "cacao scripts" at the lower right to enter the commands, and the "Data inspection" terminal to inspect files as needed.
 
 
 # Operating/tuning the loop
 
+## Controls
 
-To initialize the DM loop start the following processes (by pressing `R` on the keyboard)
+### Making sure the required processes are running
 
-1. `wfs2cmodeval-0` - Calculate the mode coefficients from the WFS
-2. `mfilt-0` - Apply modal filter
-    * Pressing the right arrow will show a context menu
-    * Set the loop gain to an appropriate value (enter, type value, enter)
-    * Set `loopON` (press enter)
-3. `mvalC2dm-0` - Apply calculated correction to DM
+First, make sure all processes are running. You can check from the milk-fpsCTRL screen. Go to the root (click left until only the list of processes is visible). Each process has 2 numbers: control process PID (left) and run process PID (right). If the PID is active, then it is green. If it has crashed it is in red.
+
+The following processes should be on (both PIDs highlighted in green) for the loop to run :
+- acquWFS-X : WFS acquisition
+- wfs2cmodeval-X :  WFS to mode values
+- mfilt-X : modal control
+- mvalC2dm-X : mode values to DM
+
+If the configuration process is not running (left PID not green), navigate to it (up down arrows) and type SHIFT+o in milk-fpsCTRL.
+
+If the run process is not running (right PID not green), navigate to it (up down arrows) and type SHIFT+r in milk-fpsCTRL, or, preferably, run the cacao-aorun command to start it, as described in step 8 of the [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf).
+
+
+### Controlling the loop
+
+The loop is controlled from the mfilt-X process in milk-fpsCTRL. First, navigate to it (up down arrow) and then expand it (right arrow) to access the parameters. The main controls are : 
+- loopON to toggle the loop on and off. Use the space bar to toggle
+- LoopZERO to set the control command to zero. Use it after you have turned the loop off to remove the last correction. Use space bar to run.
+- loopgain to set the loop integrator gain (enter, type value, enter). Values around 0.2 usually work well.
+- loopmult to set the integrator leak (enter, type value, enter). No leak is 1.0. Usually set at 0.98. At every loop iteration, the cumulative command is multiplied by this coefficient.
+
+
+### Turning off the loop
 
 To stop the any of these processes, press `ctrl-R` over the process. It is recommended to stop the processes in the reverse order that they were started.
+
+
 
 **Loop frequency**
 
