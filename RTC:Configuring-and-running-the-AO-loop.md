@@ -65,6 +65,14 @@ The loop is controlled from the mfilt-X process in milk-fpsCTRL. First, navigate
 - loopgain to set the loop integrator gain (enter, type value, enter). Values around 0.2 usually work well.
 - loopmult to set the integrator leak (enter, type value, enter). No leak is 1.0. Usually set at 0.98. At every loop iteration, the cumulative command is multiplied by this coefficient.
 
+To apply modal control (applying stronger gain for lower modes), run from the "SCExAO-specific cacao scripts" window:
+```
+$ ./setgalpha NNNN 0.8 0.1 1.3
+```
+With NNNN the number of control modes (you can check the value in the mfilt milk-fpsCTRL screen, it is the size of the arrays).
+
+
+
 
 ### Turning off the loop
 
@@ -72,9 +80,12 @@ To stop the any of these processes, press `ctrl-R` over the process. It is recom
 
 
 
+# Alignment
+
 **Loop frequency**
 
 To change the loop frequency change the pyramid modulation in `aolconf > align > pyfr*`.
+
 
 # Applying artificial turbulence
 
@@ -102,7 +113,7 @@ Some of the settings only apply during screen generation (i.e., when written to 
 | DMttintmult | 1.0 | Multiplier to affect interval between phase screen frames during streaming, effectively changing the wind speed |
 
 
-# Calibration speckles
+# Calibration speckles (astrogrid)
 
 Calibration speckles are generated using `astrogrid`, which dynamically creates tip and tilt patterns which, when applied to the DM, create copies of the central PSF. This is extremely useful for coronagraphic imaging as a means to calibrate the photometry and astrometry of the star behind the focal plane mask. See [Sahoo et al. (2020)](https://ui.adsabs.harvard.edu/abs/2020AJ....159..250S) for more technical details.
 
