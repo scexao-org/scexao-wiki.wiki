@@ -9,22 +9,38 @@ Conventions:
 
 Skip this section is the loop is already set up. Initialization should only be needed after a computer reboot.
 
+## Full install from scratch
+
+This step is only required if ROOTDIR is empty or if changes in the source code need to be propagated. This step is NOT required after a computer reboot.
+
+```
+cd AOloop
+CACAO_LOOPNUMBER=7 CACAO_DMINDEX="00" CACAO_LOOPNAME="vpyr" cacao-loop-deploy -c scexao-vispyr-bin2
+# Edit files as needed
+cacao-loop-deploy -r scexao-vispyr-bin2
+```
+
+Full instructions are on step 1 of [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf).
+
+
+### Deploy processes
+
+To (re)start processes, from ROOTDIR, run :
+```
+$ cacao-setup vispr
+```
+
+From `milk-fpsCTRL` you should see a list of processes and tasks. The left PID column should be green (process configuration running), and the right PID column should be blank (0s) as the processes are not yet running.
+
+
+
+# Running the loop
+
 The loop will be controlled from two separate TUIs:
 - milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
 - aolconf, running from /home/scexao/AOloop/AOloop0
 
 Note that you should not need to interact with the milk-fpsCTRL within the tmux session. You can start your own milk-fpsCTRL instance for manual control.
-
-
-To start processes, from ROOTDIR, run :
-```
-$ cacao-setup vispr
-```
-
-From `milk-fpsCTRL` you should see a list of processes and tasks. The right PID column will be green if the process is running.
-
-
-# Running the loop
 
 Loop is controlled from a single VNC screen. The recommended layout is showed below.
 
