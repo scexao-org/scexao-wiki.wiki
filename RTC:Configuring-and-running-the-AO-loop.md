@@ -9,7 +9,7 @@ Logging:
 - cacao scripts log into ROOTDIR/milkscriptcmd.log
 
 For debugging:
-- Set MILK_FPS_LOGOUTPUT to enable FPS logging to /milk/shm
+- Set MILK_FPS_LOGFILE to enable FPS logging
 
 
 # Initializing the loop processes
