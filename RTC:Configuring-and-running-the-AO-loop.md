@@ -81,11 +81,11 @@ The loop is controlled from the mfilt-X process in milk-fpsCTRL. First, navigate
 - loopgain to set the loop integrator gain (enter, type value, enter). Values around 0.2 usually work well.
 - loopmult to set the integrator leak (enter, type value, enter). No leak is 1.0. Usually set at 0.98. At every loop iteration, the cumulative command is multiplied by this coefficient.
 
-To apply modal control (applying stronger gain for lower modes), run from the "SCExAO-specific cacao scripts" window:
+To apply modal control (applying stronger gain for lower modes) :
 ```
-$ ./setgalpha NNNN 0.8 0.1 1.3
+$ cacao-aorun-061-setgains 0.8 -f 0.1 -t 1.3
 ```
-With NNNN the number of control modes (you can check the value in the mfilt milk-fpsCTRL screen, it is the size of the arrays).
+
 
 
 
