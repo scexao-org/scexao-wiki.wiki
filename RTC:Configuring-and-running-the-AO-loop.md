@@ -5,6 +5,10 @@ Conventions:
 - ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
 - RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
 
+Logging:
+- cacao scripts log into ROOTDIR/milkscriptcmd.log
+
+
 # Initializing the loop processes
 
 Skip this section is the loop is already set up. Initialization should only be needed after a computer reboot.
