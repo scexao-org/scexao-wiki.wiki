@@ -6,10 +6,11 @@ Conventions:
 - RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
 
 Logging:
-- cacao scripts log into ROOTDIR/milkscriptcmd.log
+- logging into: ROOTDIR/logdir
+- start cacao-fpsctrl-logtail from ROOTDIR to start logging
+- new instances of milk-fpsCTRL should be started from ROOTDIR, with MILK_FPS_LOGFILE="fpsCTRL.log"
 
-For debugging:
-- Set MILK_FPS_LOGFILE to enable FPS logging
+
 
 
 # Initializing the loop processes
