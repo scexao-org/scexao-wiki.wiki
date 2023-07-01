@@ -6,7 +6,7 @@ Conventions:
 - RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
 
 Logging:
-- logging into: ROOTDIR/logdir
+- logs are written into directory `ROOTDIR/logdir`, which should be set up to by a sym link to the main computer log directory
 - start cacao-fpsctrl-logtail from ROOTDIR to start logging
 - new instances of milk-fpsCTRL should be started from ROOTDIR, with MILK_FPS_LOGFILE="fpsCTRL.log"
 
