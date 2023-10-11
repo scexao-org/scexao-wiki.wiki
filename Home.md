@@ -15,7 +15,8 @@ This is a place for instructions, procedures, notes, and anything else needed to
 ### SCExAO Software
 * ...
 
-### VAMPIRES
+### VAMPIRES (deprecated)
+> ⚠️ this VAMPIRES information is deprecated as of June 2023
 * [VAMPIRES Observing: Calibrations](./VAMPIRES:Observing:Calibrations)
 * [VAMPIRES Observing: Standard-modes](./VAMPIRES:Observing:Standard-modes)
 * [VAMPIRES Observing: Halpha-SDI-mode](./VAMPIRES:Observing:Halpha-SDI-mode)
@@ -23,13 +24,6 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [Settings and common commands](./VAMPIRES:Settings)
 * [VAMPIRES Pupil viewing camera](./VAMPIRES:Pupil-viewing-camera)
 * [Troubleshooting VAMPIRES](./VAMPIRES:Troubleshooting)
-
-### 🚧: New VAMPIRES
-These are mostly just stubs for Miles to work on later
-* [Camera Control Procedure](./NewVAMPIRES:Cameras)
-* [Device Control Procedure](./NewVAMPIRES:Devices)
-* [Calibration procedures](./NewVAMPIRES:Calibrations)
-* [Observing procedures](./NewVAMPIRES:Observing)
 
 ### GLINT
 * [GLINT camera setup and logging](./GLINT:Camera-setup)
