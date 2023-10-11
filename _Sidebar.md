@@ -13,11 +13,6 @@
     * [Pupil viewing camera](./VAMPIRES%3APupil-viewing-camera)
     * [Settings](./VAMPIRES%3ASettings)
     * [Troubleshooting](./VAMPIRES%3ATroubleshooting)
-  * NewVAMPIRES
-    * [Calibrations](./NewVAMPIRES%3ACalibrations)
-    * [Cameras](./NewVAMPIRES%3ACameras)
-    * [Devices](./NewVAMPIRES%3ADevices)
-    * [Observing](./NewVAMPIRES%3AObserving)
   * PDI
     * [Observing CHARIS FPDI](./PDI%3AObserving-CHARIS-FPDI)
   * RTC
