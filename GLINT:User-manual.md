@@ -1,0 +1,27 @@
+## Physical layout
+
+As of January 2024, GLINT looks like this:
+
+(Real pic TBD)
+
+(Real pic + arrows and labels)
+
+(Solidworks TBD)
+
+(TBD pic of global side view of scexao, glint side)
+
+## Optical diagrams
+
+The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines as follows:
+
+(TBD pupil pic)
+
+(TBD ray diagrams)
+
+## SCExAO IR bench, just upsteam of GLINT
+
+Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10:
+
+![Scexao IR bench](/images/scexao_upstream.jpeg)
+
+
