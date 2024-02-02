@@ -5,6 +5,7 @@ The GLINT camera is connected to `scexao5` by cameralink (via a fibre optics ext
 Follow the SCExAO setup procedure for lab testing (link [here](https://docs.google.com/document/d/1XkNXctWceMMb-MQ4VHzt0knYiTTiek80Mz9cIRzkmy0/edit?usp=sharing)). You should end up with your local VNC window showing the main `scexao2` computer GUI desktop, with the artificial source powered on, like this:
 
 ![Scexao2 main screen](/images/scexao2_screen.jpg)
+![Scexao2 main screen](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao2_screen.jpg)
 
 Send the light to GLINT: 
 > nuller_pickoff in
