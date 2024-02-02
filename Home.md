@@ -26,7 +26,10 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * [Troubleshooting VAMPIRES](./VAMPIRES:Troubleshooting)
 
 ### GLINT
-* [GLINT camera setup and logging](./GLINT:Camera-setup)
+* [Alignment cams and science cam setup](./GLINT:Camera-setup)
+* [Conex stage alignment](./GLINT:Conex-stage-alignment)
+* [BMC alignment](./GLINT:BMC-alignment)
+* [GLINT User Manual](./GLINT:User-manual)
 
 ### PDI
 * [CHARIS and FPDI observing note](./PDI:Observing-CHARIS-FPDI)

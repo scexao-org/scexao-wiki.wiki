@@ -11,6 +11,8 @@ Send the light to GLINT:
 
 The pickoff is labeled as the 'IR Bench Photonics / Photonics PO' (red arrow in the above screenshot). You should see the PSF on Pelila deform as the pickoff moves in.
 
+## Alignment camera setup
+
 In a separate VNC window on your local machine, connect to the `scexao5` computer, where the GLINT cameras are. You might see something like this:
 
 (TBD PIC)
@@ -54,6 +56,10 @@ For example,
 For further details on the commands, see the `camstack` repo.
 
 To exit the tmux and return to the terminal, press `CTRL+b` and then `d`.
+
+## Science camera setup
+
+(TBD)
 
 ## Logging data
 * On `scexao6`, do `cd ~/AOloop/AOloop0` and then do `./aolconf -n`.
