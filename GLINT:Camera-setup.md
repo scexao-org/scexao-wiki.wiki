@@ -28,8 +28,5 @@ While in the tmux, use the following commands:
 * Press `R` to fo to the 'Record and Analyse' menu
 * Scroll down to option which says `START logging glint`. Press enter to start logging, and press enter again to stop.
 
-
-
-
-
+Testing
 
