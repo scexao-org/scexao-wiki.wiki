@@ -25,3 +25,8 @@ Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Co
 ![Scexao IR bench](/images/scexao_upstream.jpeg)
 
 
+## Misc
+
+The two Point Grey cameras are CM3-U3-13Y3M-CS
+
+
