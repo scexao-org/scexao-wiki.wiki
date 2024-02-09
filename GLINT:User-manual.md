@@ -28,5 +28,6 @@ Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Co
 ## Misc
 
 The two Point Grey cameras are CM3-U3-13Y3M-CS
+The DM is a BM HEX-111
 
 

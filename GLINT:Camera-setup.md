@@ -91,27 +91,15 @@ tmux a -t glintpg_ctrl
 
 This tmux does flow control for the cameras. Two underlying tmuxes `glintpg1_fgrab` and `glintpg2_fgrab` actually are performing the freerun acquisition under the hood.
 
-There's a good chance you also want to flatten the DM. Enter the `bmc` tmux:
+To control the DM, enter a new terminal (not a tmux) in `scexao5`, and migrate to the directory
 ```bash
-tmux a -t bmc
+/home/scexao/steph
 ```
 
-In the `bmc` tmux,
+Run the memsControl script in ipython:
 ```bash
-TBD
+ipython -i memsControl.py
 ```
-
-The quickest way to take data from both cameras (without metadata) is to do this in the `glint_ctrl` tmux: load the shared memory object, take frames as numpy arrays, then save those arrays to disk with astropy.fits:
-
-```bash
-from pyMilk.interfacing.isio_Hamlin import SHM
-from astropy.io import fits
-
-shm = SHM(“the name of the SHM for your camera goes here”)
-data = shm.multi_recv_data(nframes, outputFormat=2)
-fits.writeto(“filename.fits”, data)
-```
-
 
 While in the tmux, you can use the following commands, prepended with `pg1` (pupil plane) or `pg2` (focal plane):
 * Set the camera to the GLINT subwindow (default): `set_camera_mode(12)`
@@ -125,6 +113,29 @@ While in the tmux, you can use the following commands, prepended with `pg1` (pup
 For further details on the commands, see the `camstack` repo.
 
 To exit the tmux and return to the terminal, press `CTRL+b` and then `d`.
+
+### Gettings FITS images of the camera readouts
+
+The quickest way to take data from both cameras (without metadata) is to do this in the `glint_ctrl` tmux: load the shared memory object, take frames as numpy arrays, then save those arrays to disk with astropy.fits:
+
+```bash
+from pyMilk.interfacing.isio_shmlib import SHM
+from astropy.io import fits
+import numpy as np
+
+shm = SHM(“the name of the SHM for your camera goes here”)
+data = np.array(data)
+data = shm.multi_recv_data(nframes)
+fits.writeto(“filename.fits”, data)
+```
+
+The shared memory (SHM) names can be seen in a regular terminal with 
+```bash
+milk-streamCTRL
+```
+
+(Note that to transfer the images to local, you may have to transfer them to scexao6 first.)
+
 
 ## Science camera setup
 
