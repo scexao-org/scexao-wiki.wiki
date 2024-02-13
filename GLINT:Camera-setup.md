@@ -114,7 +114,7 @@ For further details on the commands, see the `camstack` repo.
 
 To exit the tmux and return to the terminal, press `CTRL+b` and then `d`.
 
-### Gettings FITS images of the camera readouts
+### Gettings FITS images of the alignment camera readouts
 
 The quickest way to take data from both cameras (without metadata) is to do this in the `glint_ctrl` tmux: load the shared memory object, take frames as numpy arrays, then save those arrays to disk with astropy.fits:
 
