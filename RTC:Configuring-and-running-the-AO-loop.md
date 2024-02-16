@@ -3,7 +3,7 @@ The loop name is vpyr, and loop number is 7 (subject to change - check regularly
 
 To check if the loop is already set up, run:
 ```
-$ cacao-loops
+cacao-loops
 ```
 
 Conventions:
