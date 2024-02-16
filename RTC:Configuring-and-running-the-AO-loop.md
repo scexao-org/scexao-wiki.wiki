@@ -1,5 +1,10 @@
 The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer, and is running from the directory /home/scexao/AOloop.
-The loop name is vpyr, and loop number is 7.
+The loop name is vpyr, and loop number is 7 (subject to change - check regularly).
+
+To check if the loop is already set up, run:
+```
+$ cacao-loops
+```
 
 Conventions:
 - ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
