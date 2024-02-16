@@ -6,6 +6,12 @@ To check if the loop is already set up, run:
 cacao-loops
 ```
 
+If ocam2d is not running:
+```
+camstack -s pueo
+```
+
+
 Conventions:
 - ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
 - RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
