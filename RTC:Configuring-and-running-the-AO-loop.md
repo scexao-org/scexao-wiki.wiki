@@ -3,6 +3,8 @@ The loop name is vispyr2, and loop number is 7 (subject to change - check regula
 
 # 1. Initial setup and checks
 
+Upon reboot, the loop should already be setup.
+
 To check if the loop is already set up, run (from anywhere on the system):
 ```
 cacao-loops
@@ -17,18 +19,20 @@ Last access script : /usr/local/milk/bin/cacao-fpsctrl-TUI
 Last access time   : 2024-02-17 02:37:47.248393258 +0000
 ```
 
-Then proceed to section 3.
+If so, then proceed to section 3.
 
 If you do not see this entry, the loop needs to be set up - see section 2.
 
 
-If ocam2d is not running:
+Check also if ocam2d is not running using the milk-streamCTRL tool.
+
+If ocam2d is not spinning, run:
 ```
 camstack -s pueo
 ```
 
 
-Conventions:
+AO loop conventions:
 - ROOTDIR is /home/scexao/AOloop/vispyr2-rootdir
 - RUNDIR is /home/scexao/AOloop/vispyr2-rootdir/vispyr2-rundir
 
@@ -50,9 +54,10 @@ This step is only required if ROOTDIR is empty or if changes in the source code 
 
 ```
 cd AOloop
-CACAO_LOOPNUMBER=7 CACAO_DMINDEX="00" CACAO_LOOPNAME="vispyr2" cacao-loop-deploy -c scexao-vispyr-bin2
-# Edit files as needed
-cacao-loop-deploy -r scexao-vispyr-bin2
+cacao-loop-deploy scexao-vispyr-bin2
+# Equivalent to :
+# CACAO_LOOPNUMBER=7 CACAO_DMINDEX="00" CACAO_LOOPNAME="vispyr2" cacao-loop-deploy -c scexao-vispyr-bin2
+# cacao-loop-deploy -r scexao-vispyr-bin2
 ```
 
 Full instructions are on step 1 of [scexao cacao example page](https://github.com/cacao-org/cacao/tree/dev/AOloopControl/examples/scexao-vispyr-bin2-conf).
