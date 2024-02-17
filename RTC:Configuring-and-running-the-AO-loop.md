@@ -1,7 +1,9 @@
 The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer, and is running from the directory /home/scexao/AOloop.
 The loop name is vispyr2, and loop number is 7 (subject to change - check regularly).
 
-To check if the loop is already set up, run:
+# 1. Initial setup and checks
+
+To check if the loop is already set up, run (from anywhere on the system):
 ```
 cacao-loops
 ```
@@ -15,8 +17,9 @@ Last access script : /usr/local/milk/bin/cacao-fpsctrl-TUI
 Last access time   : 2024-02-17 02:37:47.248393258 +0000
 ```
 
-Then proceed to section 2.
-If you do not see this entry, the loop needs to be set up - see section 1.
+Then proceed to section 3.
+
+If you do not see this entry, the loop needs to be set up - see section 2.
 
 
 If ocam2d is not running:
@@ -37,7 +40,7 @@ Logging:
 
 
 
-# 1. Initializing the loop processes
+# 2. Initializing the loop processes
 
 Skip this section is the loop is already set up. Initialization should only be needed after a computer reboot.
 
@@ -59,14 +62,14 @@ Full instructions are on step 1 of [scexao cacao example page](https://github.co
 
 To (re)start processes, from ROOTDIR, run :
 ```
-$ cacao-setup vispr2
+$ cacao-setup vispyr2
 ```
 
 From `milk-fpsCTRL` you should see a list of processes and tasks. The left PID column should be green (process configuration running), and the right PID column should be blank (0s) as the processes are not yet running.
 
 
 
-# Running the loop
+# 3. Running the loop
 
 The loop will be controlled from two separate TUIs:
 - milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
