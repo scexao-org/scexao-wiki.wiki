@@ -1,5 +1,5 @@
 The visible pyramid AO loop is controlled from the `scexao6`/`scexaoRTC` computer, and is running from the directory /home/scexao/AOloop.
-The loop name is vpyr, and loop number is 7 (subject to change - check regularly).
+The loop name is vispyr2, and loop number is 7 (subject to change - check regularly).
 
 To check if the loop is already set up, run:
 ```
@@ -13,8 +13,8 @@ camstack -s pueo
 
 
 Conventions:
-- ROOTDIR is /home/scexao/AOloop/vpyr-rootdir
-- RUNDIR is /home/scexao/AOloop/vpyr-rootdir/vpyr-rundir
+- ROOTDIR is /home/scexao/AOloop/vispyr2-rootdir
+- RUNDIR is /home/scexao/AOloop/vispyr2-rootdir/vispyr2-rundir
 
 Logging:
 - logs are written into directory `ROOTDIR/logdir`, which should be set up to by a sym link to the main computer log directory
@@ -34,7 +34,7 @@ This step is only required if ROOTDIR is empty or if changes in the source code 
 
 ```
 cd AOloop
-CACAO_LOOPNUMBER=7 CACAO_DMINDEX="00" CACAO_LOOPNAME="vpyr" cacao-loop-deploy -c scexao-vispyr-bin2
+CACAO_LOOPNUMBER=7 CACAO_DMINDEX="00" CACAO_LOOPNAME="vispyr2" cacao-loop-deploy -c scexao-vispyr-bin2
 # Edit files as needed
 cacao-loop-deploy -r scexao-vispyr-bin2
 ```
@@ -46,7 +46,7 @@ Full instructions are on step 1 of [scexao cacao example page](https://github.co
 
 To (re)start processes, from ROOTDIR, run :
 ```
-$ cacao-setup vispr
+$ cacao-setup vispr2
 ```
 
 From `milk-fpsCTRL` you should see a list of processes and tasks. The left PID column should be green (process configuration running), and the right PID column should be blank (0s) as the processes are not yet running.
