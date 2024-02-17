@@ -6,6 +6,19 @@ To check if the loop is already set up, run:
 cacao-loops
 ```
 
+If the loop is already set up, you should see this entry:
+
+```
+LOOP  7 using DM 00 ( 50 x 50 )  NAME: vispyr2
+rootdir     : /home/scexao/AOloop/vispyr2-rootdir
+Last access script : /usr/local/milk/bin/cacao-fpsctrl-TUI
+Last access time   : 2024-02-17 02:37:47.248393258 +0000
+```
+
+Then proceed to section 2.
+If you do not see this entry, the loop needs to be set up - see section 1.
+
+
 If ocam2d is not running:
 ```
 camstack -s pueo
@@ -24,7 +37,7 @@ Logging:
 
 
 
-# Initializing the loop processes
+# 1. Initializing the loop processes
 
 Skip this section is the loop is already set up. Initialization should only be needed after a computer reboot.
 
