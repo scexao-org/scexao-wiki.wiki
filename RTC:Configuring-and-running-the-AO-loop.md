@@ -77,8 +77,21 @@ From `milk-fpsCTRL` you should see a list of processes and tasks. The left PID c
 # 3. Running the loop
 
 The loop will be controlled from two separate TUIs:
-- milk-fpsCTRL, running within tmux session "vpyr_fpsCTRL"
-- aolconf, running from /home/scexao/AOloop/AOloop0
+
+fpsCTRL TUI:
+```
+cd /home/scexao/AOloop/vispyr2-rootdir
+cacao-fpsctrl-TUI
+```
+
+Alignment TUI:
+```
+cd ~/AOloop/AOloop0
+./aolconf -n
+# Press ENTER when prompted
+# then press A and ENTER
+```
+
 
 Note that you should not need to interact with the milk-fpsCTRL within the tmux session. You can start your own milk-fpsCTRL instance for manual control.
 
