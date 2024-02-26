@@ -7,7 +7,7 @@ Follow the SCExAO setup procedure for lab testing (link [here](https://docs.goog
 <!---
 [Scexao2 main screen](/images/scexao2_screen.jpg)
 -->
-[Scexao2 main screen](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao2_screen.jpg)
+![Scexao2 main screen](https://github.com/scexao-org/scexao-wiki/raw/main/images/scexao2_screen.jpg)
 
 
 *Point of courtesy: Always leave things in the same state as you found them. It might help to take a screenshot as you start.*
@@ -22,7 +22,7 @@ The pickoff is labeled as the 'IR Bench Photonics / Photonics PO' (red arrow in 
 <!---
 [Photonics pickoff](/images/ir_bench_pickoff.jpg)
 -->
-[Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/ir_bench_pickoff.jpg)
+![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/ir_bench_pickoff.jpg)
 
 
 ## Alignment camera and DM setup
@@ -32,7 +32,7 @@ In a separate VNC window on your local machine, connect to the `scexao5` compute
 <!---
 [SCExAO5 VNC](/images/scexao5_vnc.jpg)
 -->
-[SCExAO5 VNC](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao5_vnc.jpg)
+![SCExAO5 VNC](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao5_vnc.jpg)
 
 
 Check the DM controller showing up in the device tree:
@@ -153,5 +153,5 @@ Here's a handy cheatsheet for the above:
 <!---
 [Diagram](/images/Turning_on_SCExAO_Cam.pdf)
 -->
-[Diagram](https://github.com/scexao-org/scexao-wiki/blob/main/images/Turning_on_SCExAO_Cam.pdf)
+![Diagram](https://github.com/scexao-org/scexao-wiki/blob/main/images/Turning_on_SCExAO_Cam.pdf)
 

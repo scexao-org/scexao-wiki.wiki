@@ -22,12 +22,21 @@ The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines 
 
 Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10:
 
-![Scexao IR bench](/images/scexao_upstream.jpeg)
+![Scexao IR bench](/images/scexao_upstream.jpg)
 
+## DM system components
+
+The DM is a BM HEX-111
+
+![DM controller](/images/dm_controller.jpg)
+
+## Suruga Seiki chip stage system components
+
+![Suruga controllers](/images/suruga_controllers.jpg)
 
 ## Misc
 
 The two Point Grey cameras are CM3-U3-13Y3M-CS
-The DM is a BM HEX-111
+
 
 
