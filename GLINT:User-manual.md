@@ -22,17 +22,19 @@ The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines 
 
 Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10:
 
-![Scexao IR bench](/images/scexao_upstream.jpg)
+![Scexao IR bench](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao_upstream.jpg)
 
 ## DM system components
 
 The DM is a BM HEX-111
 
-![DM controller](/images/dm_controller.jpg)
+![DM controller](https://github.com/scexao-org/scexao-wiki/blob/main/images/dm_controller.jpg)
+The BM DM controller
 
 ## Suruga Seiki chip stage system components
 
-![Suruga controllers](/images/suruga_controllers.jpg)
+![Suruga controllers](https://github.com/scexao-org/scexao-wiki/blob/main/images/suruga_controllers.jpg)
+The Suruga Seiki controllers. The exact axes that each controls are indicated with tape on the back, where the I/O cables plug in.
 
 ## Misc
 
