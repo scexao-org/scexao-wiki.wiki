@@ -22,7 +22,7 @@ The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines 
 
 Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10:
 
-![Scexao IR bench](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao_upstream.jpg)
+![Scexao IR bench](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao_upstream.jpeg)
 
 ## DM system components
 
