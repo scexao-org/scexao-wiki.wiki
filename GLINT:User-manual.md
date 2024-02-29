@@ -24,6 +24,10 @@ Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Co
 
 ![Scexao IR bench](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao_upstream.jpeg)
 
+Physical view of the SCExAO IR bench just upstream of GLINT (which has been removed):
+
+![Scexao IR physical](https://github.com/scexao-org/scexao-wiki/blob/main/images/ir_bench_dove.jpeg)
+
 ## GLINT I/O connection diagram
 
 ![GLINT I/O Connections](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_io_connections.jpeg)
