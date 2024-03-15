@@ -141,6 +141,28 @@ milk-streamCTRL
 
 (TBD)
 
+Note: As of February 2024, the fibres leading from the chip and the ones leading to the CRED1 are connected with random numbering on either side of the mating sleeve. This table shows how they are connected:
+
+| CHIP end | CRED1 end |
+|----------|-----------|
+|     1     |           |
+|     2     |     4      |
+|     3     |           |
+|     4     |           |
+|     5     |     7      |
+|     6     |           |
+|     7     |           |
+|     8     |           |
+|     9     |     8      |
+|     10     |           |
+|     11     |     19      |
+|     12     |      14     |
+|     13   |           |
+|     14   |      12     |
+|     15   |           |
+|     16   |           |
+|     (None)   |     2      |
+
 ## Logging data
 * On `scexao6`, do `cd ~/AOloop/AOloop0` and then do `./aolconf -n`.
 * Press `R` to fo to the 'Record and Analyse' menu
