@@ -145,23 +145,18 @@ Note: As of February 2024, the fibres leading from the chip and the ones leading
 
 | CHIP end | CRED1 end |
 |----------|-----------|
-|     1     |           |
+|     1     |     3      |
 |     2     |     4      |
-|     3     |           |
-|     4     |           |
+|     3     |      5     |
+|     4     |      6     |
 |     5     |     7      |
-|     6     |           |
-|     7     |           |
-|     8     |           |
+|     6     |     11      |
 |     9     |     8      |
-|     10     |           |
+|     10     |     9      |
 |     11     |     19      |
 |     12     |      14     |
-|     13   |           |
+|     13   |      10     |
 |     14   |      12     |
-|     15   |           |
-|     16   |           |
-|     (None)   |     2      |
 
 ## Logging data
 * On `scexao6`, do `cd ~/AOloop/AOloop0` and then do `./aolconf -n`.
