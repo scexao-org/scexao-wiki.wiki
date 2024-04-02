@@ -10,20 +10,32 @@ Follow the SCExAO setup procedure for lab testing (link [here](https://docs.goog
 ![Scexao2 main screen](https://github.com/scexao-org/scexao-wiki/raw/main/images/scexao2_screen.jpg)
 
 
-*Point of courtesy: Always leave things in the same state as you found them. It might help to take a screenshot as you start.*
+Points of courtesy: 
+- Schedule your bench use in the SCExAO calendar.
+- When you start, tell people on the Slack *bench-use* channel that it's being used, and continue to monitor the channel.
+- Always leave things in the same state as you found them. It might help to take a screenshot as you start.
+
 
 Now, use one of the `scexao2` xterm windows to send the light to GLINT: 
 ```bash
 nuller_pickoff in
 ```
 
-The pickoff is labeled as the 'IR Bench Photonics / Photonics PO' (red arrow in the above screenshot). You should see the PSF on Pelila deform as the pickoff beamsplitter (red arrow below) moves in.
+The pickoff is labeled as the 'IR Bench Photonics / Photonics PO' (red arrow in the above screenshot). You should see the PSF on Pelila deform as the pickoff beamsplitter (red arrow below) moves in. 
 
 <!---
 [Photonics pickoff](/images/ir_bench_pickoff.jpg)
 -->
 ![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/ir_bench_pickoff.jpg)
 
+Note that Palila is the CRED2 used for general stuff. Apapane is the more sensitive CRED1 which takes fibers from various instruments, and another alignment is required to send GLINT's outputs to it:
+
+(( TBD: INSTRUCTION FOR PUTTING IN THE RIGHT SLIT FOR GLINT TO ROUTE TO APAPANE ))
+
+1. Select spectroscopic mode
+2. Palila will display 'GLINT H-band'
+3. Ctrl-P switches the Palila display from focal to pupil plane
+4. Photonics PO: '90:10 BS' means '90% goes to photonics, 10% to PALILA'
 
 ## Alignment camera and DM setup
 
