@@ -1,8 +1,8 @@
-## Physical layout
+The following information about the orientation and layout of GLINT is current as of the upgraded instrument in Jan. 2024.
 
-(Solidworks TBD)
+## Nasmyth orientation
 
-Global views GLINT on SCExAO (Jan. 2024):
+Global views GLINT on SCExAO:
 
 ![Nasmyth, telescope on left](https://github.com/scexao-org/scexao-wiki/blob/main/images/nasmyth_telescope_left.jpeg)
 
@@ -10,7 +10,15 @@ Global views GLINT on SCExAO (Jan. 2024):
 
 ![Nasmyth, telescope ahead](https://github.com/scexao-org/scexao-wiki/blob/main/images/nasmyth_telescope_ahead.jpeg)
 
-## Optical diagrams
+## GLINT layout
+
+This is a Solidworks rendering of GLINT:
+
+![Solidworks](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_solidworks.jpg)
+
+Ray diagram:
+
+![Ray diagram](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_schematic.jpeg)
 
 The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines as follows:
 
@@ -20,7 +28,7 @@ The magnification of the pupil is 0.6, and the 3-subaperture mask has baselines 
 
 ## SCExAO IR bench, just upsteam of GLINT
 
-Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10 (Jan. 2024):
+Moving upstream from GLINT, there is a dove prism, then a focusing lens, then Conex 9 and 10:
 
 ![Scexao IR bench](https://github.com/scexao-org/scexao-wiki/blob/main/images/scexao_upstream.jpeg)
 

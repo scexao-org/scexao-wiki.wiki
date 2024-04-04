@@ -182,5 +182,5 @@ Here's a handy cheatsheet for the above:
 <!---
 [Diagram](/images/Turning_on_SCExAO_Cam.pdf)
 -->
-![Diagram](https://github.com/scexao-org/scexao-wiki/blob/main/images/Turning_on_SCExAO_Cam.pdf)
+![Diagram](https://github.com/scexao-org/scexao-wiki/blob/main/images/Turning_on_SCExAO_Cam.png)
 
