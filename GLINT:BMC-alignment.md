@@ -28,15 +28,15 @@ Select 'IRSPECTRO spectroscopic mode'. This change will be reflected in the stat
 
 '< Back >' will save new position as the default. 'IR Spectro Col' should then show 'GLINT V-groove.'
 
-![Photometric mode, saturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/photom_saturated.jpg)
+![Photometric mode, saturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/photom_saturated.jpg){ width=3cm }
 
 If you see something like the above on the detector, use an ND filter; this is photometric mode with saturated and unfocused blobs. To focus them, in scexao2 xterm window, do 'Manual Fibre Alignment' and 'Focus in/out' (note there is a bit of delay). You should eventually get something that looks like this:
 
-![Photometric mode, nonsaturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/photom_nonsaturated.jpg)
+![Photometric mode, nonsaturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/photom_nonsaturated.jpg){ width=3cm }
 
-Now, go 'IRSPECTRO spectroscopic mode'
+Now, go 'IRSPECTRO spectroscopic mode'. You should see something like this:
 
-![Photometric mode, nonsaturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/dispersed.jpg)
+![Photometric mode, nonsaturated](https://github.com/scexao-org/scexao-wiki/blob/main/images/dispersed.jpg){ width=3cm }
 
 When done with testing, in scexao2 xterm window, it's recommended to select 'IRSPECTRO out'. Then, 'Move pickoff out'.
 
