@@ -40,6 +40,8 @@ Physical view of the SCExAO IR bench just upstream of GLINT (which has been remo
 
 ![GLINT I/O Connections](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_io_connections.jpeg)
 
+The V-groove is an Ausoptic 16 Chan Fiber Array, 0 deg polish, glass vgroove, 127um pitch 0.4 + 0.7m, Yellow Tube, FC-APC
+
 ## DM system components
 
 The DM is a BM HEX-111. Below is the DM controller (Jan. 2024):
