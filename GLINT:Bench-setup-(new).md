@@ -97,7 +97,7 @@ CONTENT:
 ```
 
 ### Sending light to GLINT
-To get light into GLINT, move the photonics pickoff mirror (Photonics PO in the SCExAO status display). The PSF on Palila will temporarily diffract as the mirror moves, but will return to an point source once complete.
+To get light into GLINT, move the photonics pickoff mirror (Photonics PO in the SCExAO status display), which directs 90% of light to photonics. The PSF on Palila will temporarily diffract as the mirror moves, but will return to an point source once complete.
 
 To send light into GLINT, in the `scexao2` xterm run `photonics_pickoff in`. Alternatively, in the same terminal run `photonics_pickoff out`.
 
@@ -118,15 +118,156 @@ The dichroic must be `OUT`, the compensator plate must be `IN`, and a 800nm shor
 
 
 ## Palila camera
-* Palila common controls
-* IR cam block
+Palila uses a CRED2 camera, and is primarily used to show the SCExAO PSF. Below are help commands which are printed when `h` is pressed on the palila camera window. 
 
+If the palila window is not displayed, in a new `xterm` terminal (not the terminal used to control the laser source) run `camstart -s palila`. The command `camstart` is run on `scexao5`, but this command can be run on `scexao2` when using the flag `-s`. Then in `scexao2` run `palila &` to display the camera window.
+
+```
+PALILA's INSTRUCTIONS
+-------------------
+
+camera controls:
+---------------
+q           : increase exposure time
+a           : decrease exposure time
+CTRL+q      : increase number of NDR
+CTRL+a      : decrease number of NDR
+CTRL+SHIFT+<number>: jump to NDR 2**<number>
+CRTL+o      : increase frame rate
+CTRL+l      : decrease frame rate
+CTRL+h      : hotspotalign
+CTRL+p      : camera to pupil plane/focus plane
+CTRL+i      : REACH mode in/out
+CTRL+b      : take new darks
+CTRL+SHIFT+b: take new dark for current exp
+CTRL+r      : save a reference image
+CTRL+s      : start/stop logging images
+CTRL+SHIFT+s: start/stop archiving images
+CTRL+d      : save a HDR image
+CTRL+n      : switch to external/internal trigger
+CTRL+1-6    : change filter wheel slot:
+              1. OPEN
+              2. y-band
+              3. 1550 nm, 25 nm BW
+              4. 1550 nm, 50 nm BW
+              5. J-band
+              6. H-band
+CTRL+7      : ircam block
+CTRL+ARROW  : move PSF in focal plane
+CTRL+SHIFT+ARROW  : move PSF in focal plane (more)
+CTRL+ALT+f  : change to full frame
+CTRL+ALT+0-=: change window size:
+  [0]  320 x 256    ( 160-479 x  128-383)  fps = 1500.1 Hz
+  [1]  224 x 188    ( 192-415 x  160-347)  fps = 2050.2 Hz
+  [2]  128 x 128    ( 256-383 x  192-319)  fps = 4500.6 Hz
+  [3]   64 x  64    ( 288-351 x  224-287)  fps = 9203.6 Hz
+  [4]  192 x 192    ( 224-415 x  160-351)  fps = 2200.0 Hz
+  [5]   96 x  72    ( 256-351 x  220-291)  fps = 8002.6 Hz
+  [6]  320 x 256    ( 128-447 x  128-383)  fps = 1500.1 Hz
+  [7]  224 x 188    ( 160-383 x  160-347)  fps = 2050.2 Hz
+  [8]  128 x 128    ( 224-351 x  192-319)  fps = 4500.6 Hz
+  [9]   64 x  64    ( 256-319 x  224-287)  fps = 9203.6 Hz
+  [-]  192 x 192    ( 192-383 x  160-351)  fps = 2200.0 Hz
+  [=]   96 x  72    ( 224-319 x  220-291)  fps = 8002.6 Hz
+display controls:
+----------------
+d         : subtract dark for display
+c         : display hotstpot crosses
+l         : linear/non-linear display
+m         : color/gray color-map
+o         : bullseye on the PSF
+i         : history of PSF positions
+v         : start/stop accumulating and averaging frames
+g         : seeing measurement (averaging must be on)
+t         : Strehl measurement (averaging must be on)
+z         : zoom/unzoom on the center of the image
+r         : subtract a reference image
+
+mouse controls:
+--------------
+mouse     : display of the flux under the mouse pointer
+left click: measure distances in mas
+
+ESC       : quit Palila
+```
 ## Apapane camera
-* Getting up spectrograph window
-* Apapane common controls
+Apapane uses a CRED1 camera, and is used to display spectrograph outputs. Below are help commands which are printed when `h` is pressed on the apapane camera window. 
 
+If the apapane window is not displayed, in a new `xterm` terminal (not the terminal used to control the laser source, nor the terminal used for palila) run `camstart -s apapane`. Then in `scexao2` run `apapane &` to display the camera window.
+
+```
+APAPANE's INSTRUCTIONS
+-------------------
+
+camera controls:
+---------------
+q           : increase exposure time
+a           : decrease exposure time
+e           : display  CRED1 gain
+w           : increase CRED1 gain
+s           : decrease CRED1 gain
+CTRL+q      : increase number of NDR
+CTRL+a      : decrease number of NDR
+CTRL+SHIFT+<number>: jump to NDR 2**<number>
+CTRL+o      : increase frame rate
+CTRL+l      : decrease frame rate
+CTRL+h      : hotspotalign
+CTRL+i      : REACH mode in/out
+CTRL+b      : take new darks
+CTRL+SHIFT+b: take new dark for current exp
+CTRL+r      : save a reference image
+CTRL+s      : start/stop logging images
+CTRL+SHIFT+s: start/stop archiving images
+CTRL+d      : save a HDR image
+CTRL+n      : switch to external/internal trigger
+CTRL+1-6    : change filter wheel slot:
+              1. OPEN
+              2. y-band
+              3. 1550 nm, 25 nm BW
+              4. 1550 nm, 50 nm BW
+              5. J-band
+              6. H-band
+CTRL+7      : ircam block
+CTRL+ARROW  : move PSF in focal plane
+CTRL+ALT+f  : change to full frame
+CTRL+ALT+0-=: change window size:
+        FULL/0:
+        [0] 320 x 256    (   0-319,  0-255 ) fps =  1738.15 Hz
+        [1]  64 x  64    ( 128-191, 96-159 ) fps = 20679.01 Hz
+        [2] 128 x 128    (  96-223, 64-191 ) fps =  7008.36 Hz
+        [3] 160 x 160    (  64-223, 48-207 ) fps =  4926.47 Hz
+        [4] 192 x 192    (  64-255, 32-223 ) fps =  3570.15 Hz
+        [5] 224 x 224    (  32-255, 16-239 ) fps =  2704.52 Hz
+        [6] 256 x 256    (  32-287,  0-255 ) fps =  2117.12 Hz
+        [7] 160 x  80    (  64-223, 88-167 ) fps =  9305.55 Hz
+        [8] 192 x  80    (  64-255, 88-167 ) fps =  8065.61 Hz
+
+display controls:
+----------------
+d         : subtract dark for display
+c         : display hotstpot crosses
+l         : linear/non-linear display
+m         : color/gray color-map
+o         : bullseye on the PSF
+i         : history of PSF positions
+v         : start/stop accumulating and averaging frames
+g         : seeing measurement (averaging must be on)
+z         : zoom/unzoom on the center of the image
+r         : subtract a reference image
+
+mouse controls:
+--------------
+mouse     : display of the flux under the mouse pointer
+left click: measure distances in mas
+
+ESC       : quit apapane
+```
 
 ## IR Spectrograph fiber manual alignment (spectrograph control)
+
+If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view
+
+From the root display, click `6 GLINT`. 
 
 # `scexao5` setup: GLINT user bench
 
