@@ -1,6 +1,13 @@
-# Manual control
-## MEMS DM
+# GUI tour
 
-## Mega Mount 5000
+## Manual control
+### MEMS DM
 
-# Save frames
+### Mega Mount 5000
+
+## Simulated control
+
+
+
+## Save data
+
