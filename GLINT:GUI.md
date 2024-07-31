@@ -1,13 +1,37 @@
 # GUI tour
 
-## Manual control
-### MEMS DM
+# Manual control
+## MEMS DM
+### Baselines
 
-### Mega Mount 5000
+### Segments
 
-## Simulated control
+## Mega Mount 5000
+
+### Pre-settings
+
+# Optimisation scans
+
+## Chip Scans
+
+### pitch-yaw scan
+
+### x-y scan
+
+### z scan
+
+## MEMS DM Scan
+
+### tip-tilt scan
+
+### piston scan (null scan)
+
+
+# Simulated control
 
 
 
-## Save data
+
+
+# Save data
 
