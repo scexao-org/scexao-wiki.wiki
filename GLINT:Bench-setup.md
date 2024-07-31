@@ -3,9 +3,11 @@
 ## SuperK Source
 
 ## Palila
+* Palila common controls
 
 ## Apapane
-
+* Getting up spectrograph window
+* Apapane common controls
 
 # SCExAO5 setup: GLINT user bench
 
