@@ -18,6 +18,8 @@
 
 ### x-y scan
 
+* Interpreting them
+
 ### z scan
 
 ## MEMS DM Scan
