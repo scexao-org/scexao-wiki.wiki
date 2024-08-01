@@ -9,7 +9,11 @@ Points of courtesy:
 
 If any issues are encountered, feel free to message `#bench-help`. 
 
-# `scexao2` setup: main user bench
+# `scexao2` setup: Main bench
+IP: 133.40.162.192
+
+VNC screen: 5901
+
 `scexao2` is controlled and accessed by numerous SCExAO users, but only portions of the VNC bench are useful for GLINT. Below is a screenshot of the `scexao2` bench, but do not to get too comfortable with a particular layout as this can change between different users. If there are missing terminals, you can open a new one by: 
 
 `right-click -> Applications -> Terminal Emulators -> xterm`
@@ -114,13 +118,13 @@ The dichroic splits IR and visible light. When this is not used, there is a comp
 The dichroic must be `OUT` (run `dichroic out`), and the compensator plate must be `IN`.
 
 ### Using Visible only
-The dichroic must be `OUT`, the compensator plate must be `IN`, and a 800nm short pass filter must be used by running `src_flux filter 2`. This is an eye-safe setting used during alignment.
+The dichroic must be `OUT`, the compensator plate must be `IN`, and a 800nm short pass filter must be used (`src_flux filter 2`). This is an eye-safe setting used during alignment.
 
 
 ## Palila camera
 Palila uses a CRED2 camera, and is primarily used to show the SCExAO PSF. Below are help commands which are printed when `h` is pressed on the palila camera window. 
 
-If the palila window is not displayed, in a new `xterm` terminal (not the terminal used to control the laser source) run `camstart -s palila`. The command `camstart` is run on `scexao5`, but this command can be run on `scexao2` when using the flag `-s`. Then in `scexao2` run `palila &` to display the camera window.
+
 
 ```
 PALILA's INSTRUCTIONS
@@ -190,10 +194,13 @@ left click: measure distances in mas
 
 ESC       : quit Palila
 ```
-## Apapane camera
-Apapane uses a CRED1 camera, and is used to display spectrograph outputs. Below are help commands which are printed when `h` is pressed on the apapane camera window. 
 
-If the apapane window is not displayed, in a new `xterm` terminal (not the terminal used to control the laser source, nor the terminal used for palila) run `camstart -s apapane`. Then in `scexao2` run `apapane &` to display the camera window.
+## Apapane camera
+Apapane uses a CRED1 camera to display spectrograph outputs. Below are help commands which are printed when `h` is pressed on the apapane camera window. For GLINT, it is used in full frame (320 x 256) with an H-band filter, and spectra are should appear horizontally. There are various choices for `framerate`, `exposure`, `gain`, `NDR` etc. which the user can play around with, but generally these do not need to be touched. However, `NDR 2` and a `framerate < 2000 Hz` often works well.
+
+It is not uncommon for the CRED2 camera to be used for apapane instead even though this is not the configuration that will be used during observing for GLINT. However, it is still usable, but full frame will be (620 x ---) and the spectra will appear vertical. 
+
+
 
 ```
 APAPANE's INSTRUCTIONS
@@ -265,15 +272,61 @@ ESC       : quit apapane
 
 ## IR Spectrograph fiber manual alignment (spectrograph control)
 
-If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view
 
-From the root display, click `6 GLINT`. 
+If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view. Users can click on options or select them then press enter/return on their keyboard to proceed. From the root display (i.e. if you continue to click `back` to the first page), click `6 GLINT`. 
 
-# `scexao5` setup: GLINT user bench
+There are various options:
 
-All code and data can be found in `/home/scexao/glint/`.
+`04 Move pickoff in`: (sidenote: check if this does the same thing as `photonics_pickoff in`)
+
+`07 Move pickoff out`: (sidenote: check if this does the same thing as `photonics_pickoff out`)
+
+`09 IRESPECTRO photometric mode`: this will re-image the output of the fibres, which will look like 12 point sources i.e. one for each fiber output.
+
+[INSERT IMAGE]
+
+`10 IRESPECTRO spectroscopic mode`: places the prism in, dispering the outputs of the fibers. 
+
+[INSERT IMAGE]
+
+`11 Manual Fiber alignment`: when this is selected, a new page of the GUI is shown. This allows the user to translate the detector and adjust the focus. Note that when you exit this view, the positions will be saved for GLINT specifically. This allows users to return to this position when using GLINT, despite others using apapane for different instruments.
+
+`12 IRSPECTRO out`: should not need to touch this.
+
+If not all 12 outputs are visible:
+1. Manually move the detector using the options in `11 Manual Fiber alignment`.
+2. Ensure all three apertures of the chip have light entering them by checking alignment of the MEMS DM and Mega Mount 5000.
+
+![image](https://github.com/user-attachments/assets/783d12cf-240f-4d73-8d44-bc68842d07f6)
+![image](https://github.com/user-attachments/assets/5d2dff1f-f437-4f34-8b43-66a750bcee58)
+![image](https://github.com/user-attachments/assets/02b6c8b1-4b8d-4230-97f9-c41868f92ef6)
+
+
+
+# `scexao5` setup: GLINT bench
+
+IP: 133.40.161.194
+
+VNC screen: 3
+
+All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the `tmux`](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#troubleshooting) 
+
+To open new terminals, `right-click -> Terminal Emulator`.There should be a `tmux` session running for the GLINT point grey cameras. To control these, attach 
+
+
 
 ## Camera setup
+Open a new terminal which should already be `scexao5`. If not, are you using the `scexao5` VNC?
+
+`tmux a -t glintpg_ctrl` 
+
+
+```conda activate pycapture
+ipython
+> from camstack.cams.flycapturecam import Chameleon3
+> pg1 = Chameleon3('glintpg1', 'glintpg1', 'FULL', 15322651)
+> pg2 = Chameleon3('glintpg2', 'glintpg2', 'FULL', 15322653)
+```
 
 ### Initialising cameras
 
@@ -283,11 +336,44 @@ All code and data can be found in `/home/scexao/glint/`.
 
 
 # **Troubleshooting**
-* Apapane died
-* Palila died
-* How to move optics unrelated to GLINT
-* PID error
-* Cameras aren't initialising!
+
+### Palila disappeared/is frozen! 
+*  If the palila window is not displayed, in a new `scexao2` `xterm` terminal (not the terminal used to control the laser source or the terminal used for apapane) run `camstart -s palila`. The command `camstart` is run on `scexao5`, but this command can be run on `scexao2` when using the flag `-s`. Then run `palila &` to display the camera window.
+
+* If this doesn't work:
+1. `camstart -s palila`
+2. `ssh sc5`
+3. `/opt/EDTpdv/serial_cmd -u 3 status`
+4. If nothing shows, `ssh sc2`
+5. `palila_power off`
+6. `palila_power on`
+
+Back to 1.
+
+### Apapane disappeared/is frozen!
+
+1. If the apapane window is not displayed, in a new `scexao2` `xterm` terminal (not the terminal used to control the laser source or the terminal used for palila) run `camstart -s apapane`. Then run `apapane &` to display the camera window.
+
+2. If this doesn't work, ask `#bench-help`.
+
+### How to move optics unrelated to GLINT
+1. Try tab completing e.g. if you want to move the dichroic, try `dichroic <tab>` and see the available scripts
+2. Look directly in `~/Instrument-Control-Main/bin/devices`
+3. [SCExAO documentation](https://docs.google.com/document/d/1xhOwV-4IwmwA6wljaVThrsJULG8Mx6RP4_WNyXylOuQ/edit#heading=h.szuxynubmn2l)
+
+
+* Point grey tmux error
+
+E.g. `Error:root:Polling thread: error [Fc2error(20)]`
+
+`tmux kill-session -t glintpg_ctrl`
+
+* glintpg_ctrl tmux doesn't exist
+
+`tmux new -s glintpg_ctrl`
+
+
+* Cameras aren't initialising
 
 
 
