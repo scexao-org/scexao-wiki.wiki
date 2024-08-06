@@ -1,4 +1,4 @@
-There are various SCExAO computers. GLINT users will need to directly use scexao2 & scexao5. To ssh between SCExAO computers, use `ssh sc2`, `ssh sc5` etc. into any `xterm` terminal.
+There are various SCExAO computers. GLINT users will need to control scexao2 & scexao5. To ssh between SCExAO computers, use `ssh sc2`, `ssh sc5` etc. into any `xterm` terminal.
 
 Points of courtesy:
 
@@ -34,11 +34,16 @@ To control the source, use an ordinary `scexao2` terminal.
 
 ### Turning the source on/off
 
-To turn this source on:
-`superk power on`
+To turn this source on,
 
-To turn the source off:
-`superk power off `
+```
+superk power on
+```
+
+To turn the source off,
+```
+superk power off 
+```
 
 
 ### Changing filters
@@ -311,24 +316,33 @@ VNC screen: 3
 
 All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the `tmux`](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#troubleshooting) 
 
-To open new terminals, `right-click -> Terminal Emulator`.There should be a `tmux` session running for the GLINT point grey cameras. To control these, attach 
-
+To open new terminals, `right-click -> Terminal Emulator`.
 
 
 ## Camera setup
-Open a new terminal which should already be `scexao5`. If not, are you using the `scexao5` VNC?
+There should be a tmux session called `glintpg_ctrl` running for the GLINT point grey cameras. To control these, attach to the tmux in a new `scexao5` terminal by:
 
-`tmux a -t glintpg_ctrl` 
+```
+tmux a -t glintpg_ctrl
+```
 
+### Initialising cameras
 
-```conda activate pycapture
+If the `glintpg_ctrl` tmux does not exist:
+
+```
+tmux new -s glintpg_ctrl
+```
+
+In this tmux:
+
+```
+conda activate pycapture
 ipython
 > from camstack.cams.flycapturecam import Chameleon3
 > pg1 = Chameleon3('glintpg1', 'glintpg1', 'FULL', 15322651)
 > pg2 = Chameleon3('glintpg2', 'glintpg2', 'FULL', 15322653)
 ```
-
-### Initialising cameras
 
 ### Camera controls
 
@@ -362,18 +376,33 @@ Back to 1.
 3. [SCExAO documentation](https://docs.google.com/document/d/1xhOwV-4IwmwA6wljaVThrsJULG8Mx6RP4_WNyXylOuQ/edit#heading=h.szuxynubmn2l)
 
 
-* Point grey tmux error
+### Point grey tmux error
 
-E.g. `Error:root:Polling thread: error [Fc2error(20)]`
+If there is a repeating error in the `glintpg_ctrl` tmux (which happens often), e.g. `Error:root:Polling thread: error [Fc2error(20)]`, detach from the tmux and run:
 
-`tmux kill-session -t glintpg_ctrl`
+```
+tmux kill-session -t glintpg_ctrl
+```
 
-* glintpg_ctrl tmux doesn't exist
-
-`tmux new -s glintpg_ctrl`
+Then continue to [Initialising cameras](https://github.com/scexao-org/scexao-wiki/wiki/GLINT%3ABench-setup-%28new%29/_edit#initialising-cameras).
 
 
-* Cameras aren't initialising
+### Point grey cameras aren't initialising
 
+Often after a power cycle the point grey cameras don't initialise properly i.e., when you initialise the variables `pg1` and `pg2` in the `glintpg_ctrl` tmux, there's and endless loop. To fix this, open a new terminal then
+
+```
+tmux a -t glintpg1_fgrab 
+source ~/.bashrc
+```
+
+Detach from that tmux, then
+
+```
+tmux a -t glintpg2_fgrab 
+source ~/.bashrc
+``` 
+
+Try re-initialising the cameras in `glintpg_ctrl` tmux. If this does not work, ask #bench-help.
 
 
