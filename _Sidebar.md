@@ -4,6 +4,11 @@
     * [EngineeringNotes](./AO3K%3AEngineeringNotes)
   * GLINT
     * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new))
+       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#scexao2-setup-main-bench)
+       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#scexao5-setup-glint-bench)
+    * [Terminal line: Control and data acquisition](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices-(new))
+    * [GUI: Control and data acquisition](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI-(new))
+    * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation-(new))
   * VAMPIRES
     * Observing
       * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
