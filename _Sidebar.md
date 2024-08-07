@@ -3,7 +3,7 @@
   * AO3K
     * [EngineeringNotes](./AO3K%3AEngineeringNotes)
   * GLINT
-    * [Camera setup](./GLINT%3ACamera-setup)
+    * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new))
   * VAMPIRES
     * Observing
       * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
