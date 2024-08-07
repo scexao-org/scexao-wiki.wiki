@@ -48,7 +48,7 @@ superk power off
 
 ### Changing filters
 
-There is one source filter wheel and three source ND filter wheels with numerous positions that are described in the below command help list. Ideally, when turning on the SuperK, these filters should be in their default position to ensure no camera pixels are burned. Running `src_flux default` will return the filters to this default position i.e. `nd1`, `nd2`, and `nd3` will be `OD 2.5`, and `filter` will be `Open`. When decreasing these filters, begin decreasing with `nd3`, then `nd2`, then `nd1`. Monitor apapane simultaneously, and add an [IR camera block](https://github.com/scexao-org/scexao-wiki/wiki/GLINT%3ABench-setup-%28new%29/_edit#palila-camera) to prevent pixel damage.
+There are a few filter wheels with numerous positions that are described in the below command help list. Ideally, when turning on the SuperK, these filters should be in their default position to ensure no camera pixels are burned. Running `src_flux default` will return the filters to this default position i.e. `nd1`, `nd2`, and `nd3` will be `OD 2.5`, and `filter` will be `Open`. When decreasing these filters, begin decreasing with `nd3`, then `nd2`, then `nd1`. Monitor apapane simultaneously, and add an [IR camera block](https://github.com/scexao-org/scexao-wiki/wiki/GLINT%3ABench-setup-%28new%29/_edit#palila-camera) if necessary, to prevent pixel damage.
 
 Note that it is not unusual to blast light into GLINT. Spectra are typically seen for filters `nd1 6`, `nd2 1`, `nd3 1`, `filter 1` (with an IR camera block in).
 
@@ -203,7 +203,7 @@ ESC       : quit Palila
 ## Apapane camera
 Apapane uses a CRED1 camera to display spectrograph outputs. Below are help commands which are printed when `h` is pressed on the apapane camera window. For GLINT, it is used in full frame (320 x 256) with an H-band filter, and spectra are should appear horizontally. There are various choices for `framerate`, `exposure`, `gain`, `NDR` etc. which the user can play around with, but generally these do not need to be touched. However, `NDR 2` and a `framerate < 2000 Hz` often works well.
 
-It is not uncommon for the CRED2 camera to be used for apapane instead even though this is not the configuration that will be used during observing for GLINT. However, it is still usable, but full frame will be (620 x ---) and the spectra will appear vertical. 
+It is not uncommon for the CRED2 camera to be used for apapane instead even though this is not the configuration that will be used during observing for GLINT. However, it is still usable, but full frame will be (640x512) and the spectra will appear vertical. 
 
 
 
@@ -287,14 +287,27 @@ There are various options:
 `07 Move pickoff out`: (sidenote: check if this does the same thing as `photonics_pickoff out`)
 
 `09 IRESPECTRO photometric mode`: this will re-image the output of the fibres, which will look like 12 point sources i.e. one for each fiber output.
+'IR bench photonics' > 'IR Spectro Col' refers to the collimating lens focus. This typically has to be changed after each camera change. To do so, in the scexao2 xterm window go to 'Manual Fibre Alignment'
 
-[INSERT IMAGE]
+Amplitude: step size
+Focus in/out: small steps are recommended (<=0.1 mm)
+Move up/down/left/right: movements of V-groove on detector
 
-`10 IRESPECTRO spectroscopic mode`: places the prism in, dispering the outputs of the fibers. 
+![image](https://github.com/user-attachments/assets/c5c27296-338d-4924-a5f7-9ca07772c3a6)
 
-[INSERT IMAGE]
+`10 IRESPECTRO spectroscopic mode`: places the prism in, dispering the outputs of the fibers.
 
-`11 Manual Fiber alignment`: when this is selected, a new page of the GUI is shown. This allows the user to translate the detector and adjust the focus. Note that when you exit this view, the positions will be saved for GLINT specifically. This allows users to return to this position when using GLINT, despite others using apapane for different instruments.
+[GET NEW PIC WITHOUT CROSSHAIRS] 
+
+![image](https://github.com/user-attachments/assets/f1fd5be4-771c-4162-8c51-a63237816791)
+
+`11 Manual Fiber alignment`: when this is selected, a new page of the GUI is shown:
+
+* Amplitude: step size
+* Focus in/out: small steps are recommended (<=0.1 mm)
+* Move up/down/left/right: move the V-groove on detector. Note that these directions often 
+
+Note that there is a lag when selecting from this menu. Also, when exiting this view the positions will be saved for GLINT specifically. 
 
 `12 IRSPECTRO out`: should not need to touch this.
 
@@ -314,10 +327,11 @@ IP: 133.40.161.194
 
 VNC screen: 3
 
-All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the `tmux`](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#troubleshooting) 
+All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#troubleshooting).
 
 To open new terminals, `right-click -> Terminal Emulator`.
 
+[INSERT PICTURE OF BENCH]
 
 ## Camera setup
 There should be a tmux session called `glintpg_ctrl` running for the GLINT point grey cameras. To control these, attach to the tmux in a new `scexao5` terminal by:
@@ -325,6 +339,7 @@ There should be a tmux session called `glintpg_ctrl` running for the GLINT point
 ```
 tmux a -t glintpg_ctrl
 ```
+To detach (exit) from a tmux and return to terminal, press `CTRL+b` and then `d`.
 
 ### Initialising cameras
 
@@ -344,10 +359,62 @@ ipython
 > pg2 = Chameleon3('glintpg2', 'glintpg2', 'FULL', 15322653)
 ```
 
+`pg1` is the pupil plane camera, and `pg2` is the focal plane camera.
+
+To open the camera windows, in a new terminal run
+
+```
+shmImshow.py glintpg1 &
+shmImshow.py glintpg2 &
+```
+
 ### Camera controls
+
+The settings of the point grey cameras can be changed in the the same `glintpg_ctrl` tmux python window. Usage: `pg1.<command>` or `pg1.<command>`
+
+`<command>`:
+* `get_gain()`: get the gain 
+* `set_gain(GAIN)`: set the gain to `GAIN` (often set to `0`)
+* `get_tint()`: get the integration time
+* `set_tint(INT_TIME)`: set the integration time to `INT_TIME` (often at its minimum)
+* `get_fps()`: get the framerate
+* `set_fps(FRAMERATE)`: set the framerate to `FRAMERATE`
+
+These are a handful of functions but for more, try `TAB` completing. 
 
 ## GUI setup
 
+Navigate to `/home/scexao/glint/gui/` and run,
+
+```
+python run_gui.py
+```
+
+In the terminal the following will be printed as a result of opening the DM, opening the mount, and `from pyMilk.interfacing.shm import SHM` in `open_devices.py`.
+
+```
+DEBUG - SDK Install Path: /opt/Boston
+DEBUG - BMC_PCIeOpenDM 32AW038#027 0
+DEBUG - 1 BMC PCIe cards installed.
+DEBUG - Using automatic devId: 1
+DEBUG - BMC_PCIeOpenDM opening 0
+INFO - PCIe HW Rev: 20000600
+DEBUG - Loading map file: /opt/Boston/Map/XCL111.map expected count: 144
+WARN - Map has only 140 actuators but driver expects 144 channels. Mapping the rest to #144
+INFO - Loading calibration for DM: 32AW038#027
+DEBUG - Loading map file: /opt/Boston/Map/XCL111.map expected count: 144
+WARN - Map has only 140 actuators but driver expects 144 channels. Mapping the rest to #144
+DM opened successfully
+Mount opened successfully
+/home/scexao/miniforge3/lib/python3.10/site-packages/numpy/core/getlimits.py:549: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  setattr(self, word, getattr(machar, word).flat[0])
+/home/scexao/miniforge3/lib/python3.10/site-packages/numpy/core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  return self._float_to_str(self.smallest_subnormal)
+```
+
+<img width="269" alt="image" src="https://github.com/user-attachments/assets/06dd86dc-08c5-48a1-966d-b68774ee9281">
+
+See [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI-(new)) for further instructions on operating the GUI.
 
 # **Troubleshooting**
 
@@ -404,5 +471,3 @@ source ~/.bashrc
 ``` 
 
 Try re-initialising the cameras in `glintpg_ctrl` tmux. If this does not work, ask #bench-help.
-
-
