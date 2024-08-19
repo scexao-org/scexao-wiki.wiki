@@ -437,6 +437,27 @@ Back to 1.
 
 2. If this doesn't work, ask `#bench-help`.
 
+### Apapane size-changing bug
+
+If the apapane terminal prints 
+
+```
+line 110, in open_shm_fullpath
+    shm_data = SHM(shm_name, data=data,
+UnboundLocalError: local variable 'data' referenced before assignment
+```
+
+... or is stuck in an endless look printing `Apapane is changing size`:
+
+
+![image](https://github.com/user-attachments/assets/43a75489-5c60-49c6-a019-6bfc166b6b55)
+
+Run the following in a `scexao2` terminal:
+
+```
+ rm /milk/shm/apapane_*.im.shm
+```
+
 ### How to move optics unrelated to GLINT
 1. Try tab completing e.g. if you want to move the dichroic, try `dichroic <tab>` and see the available scripts
 2. Look directly in `~/Instrument-Control-Main/bin/devices`
