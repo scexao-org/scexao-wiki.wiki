@@ -284,13 +284,10 @@ If GLINT is aligned and light is entering the photonic chip, spectra should be s
 fibinj_setup
 ```
 
-![image](https://github.com/user-attachments/assets/783d12cf-240f-4d73-8d44-bc68842d07f6)
-![image](https://github.com/user-attachments/assets/5d2dff1f-f437-4f34-8b43-66a750bcee58)
-![image](https://github.com/user-attachments/assets/02b6c8b1-4b8d-4230-97f9-c41868f92ef6)
-
-
 
 Users can click on options or select them then press enter/return on their keyboard to proceed. From the root display (i.e. if you continue to click `back` to the first page), click `6 GLINT`. 
+
+![image](https://github.com/user-attachments/assets/783d12cf-240f-4d73-8d44-bc68842d07f6)
 
 There are various options:
 
@@ -319,7 +316,9 @@ Move up/down/left/right: movements of V-groove on detector
 * Focus in/out: small steps are recommended (<=0.1 mm)
 * Move up/down/left/right: move the V-groove on detector. Note that these directions often 
 
+
 Note that there is a lag when selecting from this menu. Also, when exiting this view the positions will be saved for GLINT specifically. 
+
 
 `12 IRSPECTRO out`: should not need to touch this.
 
