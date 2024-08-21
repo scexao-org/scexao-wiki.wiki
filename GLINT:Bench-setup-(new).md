@@ -278,7 +278,19 @@ ESC       : quit apapane
 ## IR Spectrograph fiber manual alignment (spectrograph control)
 
 
-If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view. Users can click on options or select them then press enter/return on their keyboard to proceed. From the root display (i.e. if you continue to click `back` to the first page), click `6 GLINT`. 
+If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view. If this GUI is not launched, open a new terminal and run:
+
+```
+fibinj_setup
+```
+
+![image](https://github.com/user-attachments/assets/783d12cf-240f-4d73-8d44-bc68842d07f6)
+![image](https://github.com/user-attachments/assets/5d2dff1f-f437-4f34-8b43-66a750bcee58)
+![image](https://github.com/user-attachments/assets/02b6c8b1-4b8d-4230-97f9-c41868f92ef6)
+
+
+
+Users can click on options or select them then press enter/return on their keyboard to proceed. From the root display (i.e. if you continue to click `back` to the first page), click `6 GLINT`. 
 
 There are various options:
 
@@ -314,12 +326,6 @@ Note that there is a lag when selecting from this menu. Also, when exiting this 
 If not all 12 outputs are visible:
 1. Manually move the detector using the options in `11 Manual Fiber alignment`.
 2. Ensure all three apertures of the chip have light entering them by checking alignment of the MEMS DM and Mega Mount 5000.
-
-![image](https://github.com/user-attachments/assets/783d12cf-240f-4d73-8d44-bc68842d07f6)
-![image](https://github.com/user-attachments/assets/5d2dff1f-f437-4f34-8b43-66a750bcee58)
-![image](https://github.com/user-attachments/assets/02b6c8b1-4b8d-4230-97f9-c41868f92ef6)
-
-
 
 # `scexao5` setup: GLINT bench
 
