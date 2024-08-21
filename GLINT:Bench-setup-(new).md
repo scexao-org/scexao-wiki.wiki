@@ -24,8 +24,6 @@ VNC screen: 5901
 
 This display shows the status of various components and instruments that are part of `scexao2`. If this is not shown, run `scexaostatus disp` in a new terminal. 
 
-Most of the time, only the starred rows will need to be looked at for GLINT use. However, since there are many SCExAO users, they may not necessarily return the bench to a usable state for others, in which case looking at all of the rows and seeing which ones have changed is required. 
-
 ## SuperK control
 
 The light source used when testing GLINT is the supercontinuum laser called SuperK 2 SCExAO, which covers Vis & IR wavelengths. 
