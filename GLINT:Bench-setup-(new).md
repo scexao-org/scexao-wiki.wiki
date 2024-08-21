@@ -330,7 +330,7 @@ IP: 133.40.161.194
 
 VNC screen: 3
 
-All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#troubleshooting).
+All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#initialising-cameras).
 
 To open new terminals, `right-click -> Terminal Emulator`.
 
