@@ -30,7 +30,7 @@ The light source used when testing GLINT is the supercontinuum laser called Supe
 
 To control the source, use an ordinary `scexao2` terminal.
 
-![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/superk_spectrum.jpg)
+![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/superk_spectrum.jpg){width=80%}
 Above: A typical Super-K spectrum [NKT Photonics]
 
 ### Turning the source on/off
