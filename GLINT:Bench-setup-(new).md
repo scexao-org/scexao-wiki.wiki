@@ -30,9 +30,6 @@ The light source used when testing GLINT is the supercontinuum laser called Supe
 
 To control the source, use an ordinary `scexao2` terminal.
 
-![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/superk_spectrum.jpeg)
-A Super-K spectrum with drawn response curves for C-RED 1 and 2 detectors. The dashed line is at 1.55 um. [NKT Photonics+]
-
 ### Turning the source on/off
 
 To turn this source on,
@@ -338,7 +335,7 @@ All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5
 
 To open new terminals, `right-click -> Terminal Emulator`.
 
-![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_bench.jpg)
+![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/glint_alignment_bench.jpg)
 
 ## Camera setup
 There should be a tmux session called `glintpg_ctrl` running for the GLINT point grey cameras. To control these, attach to the tmux in a new `scexao5` terminal by:

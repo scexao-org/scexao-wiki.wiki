@@ -60,5 +60,8 @@ The exact axes that each controls are indicated with tape on the back, where the
 
 The two Point Grey cameras are CM3-U3-13Y3M-CS
 
+![Photonics pickoff](https://github.com/scexao-org/scexao-wiki/blob/main/images/superk_spectrum.jpeg)
+A Super-K spectrum with drawn response curves for C-RED 1 and 2 detectors. The dashed line is at 1.55 um. [NKT Photonics+]
+
 
 
