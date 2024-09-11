@@ -32,7 +32,9 @@ To control the source, use an ordinary `scexao2` terminal.
 
 ### Turning the source on/off
 
-To turn this source on,
+(A tip: take new darks for Apapane and Palila before proceeding.)
+
+To turn the source on,
 
 ```
 superk power on
@@ -274,8 +276,6 @@ ESC       : quit apapane
 ```
 
 ## IR Spectrograph fiber manual alignment (spectrograph control)
-
-A tip: take new darks for Apapane and Palila before proceeding.
 
 If GLINT is aligned and light is entering the photonic chip, spectra should be seen on apapane. The IR Spectro Fiber manual alignment GUI can be used to control this view. If this GUI is not launched, open a new terminal and run:
 
