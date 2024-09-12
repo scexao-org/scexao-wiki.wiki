@@ -1,5 +1,22 @@
 # General software tools information
 
+## What's a terminal?
+
+Many things! It's the preferred way to talk to a _server_, ie a remote computer without a screen.
+
+It's the _window_ on a computer desktop into which you type commands.
+
+It's also the _program_ that's running inside that window; the program that will actually interpret the text you type and send with `Enter` and make it do something meaningful. This one is also called the _shell_ or the _prompt_ (cuz' it prompts you for commands).
+
+There are different kind of shells, and you will often start a shell of a given type within another one.
+Mainly, you'll encounter the:
+- bash shell, used to talk to a Linux system -- it will accept commands to work on files (`cd`, `ls`, `find`, `mv`, `pwd`) and can start other programs.
+- the python shell, which accepts any valid command in python such as `pi = 2 + 2` or `print('Swaggity.')`.
+- Its big brother the Ipython shell, which does the same but looks nicer.
+
+
+## Conventions
+
 `$` at the beginning of a line represents the bash prompt.
 `>>>` is a python or ipython prompt.
 
