@@ -1,15 +1,14 @@
 # About cameras
 
-## Remote control
+Camera remote control can be achieved in two ways. Through the tmux session that actively controls the camera, and through Pyro remote procedure call.
 
-Camera remote control can be achieved in two ways. Through the tmux session that actively controls the camera, and through Pyro remotes.
+## Local control with ctrl tmux session
 
-#### Tmux
 <a name="sec_tmux"></a>
 
-An ipython shell is persistently running in a tmux on which the camera is acquired.
+An ipython shell is persistently running in a tmux on the computer where the camera is plugged.
 
-This tmux is called `<camera>_ctrl`, e.g. `glint_ctrl`.
+This tmux is called `<camera>_ctrl`, e.g. `glint_ctrl`, `apapane_ctrl`.
 
 In this ipython sessions lives the object `cam`, that allows to access camera parameters and controls.
 
@@ -22,14 +21,26 @@ The most-regularly used functions of the `cam` object are directly *promoted* to
 ssh scexao@scexao5 "tmux send-keys -t glint_ctrl \"set_tint(0.3)\""
 ```
 
-#### Pyro remotes
+## Remote control with pyro
 <a name="sec_pyro"></a>
 
 This will work from *any* computer on the Subaru network (a side note on great power and great responsibility, yada yada), pending the appropriate packages are installed.
 
-For the most used cameras, the `cam` object that lives in the ipython in the `<cam>_ctrl` tmux is bound into a network server that encapsulates function calls transparently.
+Pyro is a remote procedure call package for python object. It works essentially as:
+- You create an object that has the functionality you need (e.g., camera controller), on a given machine.
+- This object is given a NAME and a PyroServer is started in its process to expose it to the world.
+- NAME is registered to a Pyro phonebook (called the nameserver).
 
-For instance, changing the NDR on GLINT can become as easy as:
+When you want to establish a client connection:
+- You hit up the nameserver (which has a persistent address) for a given object NAME
+- Nameserver provides you back with the exact address of object NAME
+- You now have a network pointer to object NAME and can call its functions!
+
+In practice:
+
+For the most used cameras, the `cam` object that lives in the ipython in the `<cam>_ctrl` tmux is bound to a pyro server.
+
+From the client side, practically changing the NDR on GLINT can become as easy as:
 ```python
 from swmain.network.pyroclient import connect # Requires scxconf and will fetch the IP addresses there.
 from camstack.pyro_keys import GLINT # Optional, it's really just the string "GLINT"
