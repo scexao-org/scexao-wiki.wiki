@@ -44,7 +44,7 @@ From the client side, practically changing the NDR on GLINT can become as easy a
 ```python
 from swmain.network.pyroclient import connect # Requires scxconf and will fetch the IP addresses there.
 from camstack.pyro_keys import GLINT # Optional, it's really just the string "GLINT"
-g = connect(GLINT)
+g = connect(GLINT) # The address of the SCExAO nameserver is hardcoded in the connect function. You can otherwise use connect_generic if you need the AO nameserver or another one.
 
 # And now you have the g object alive in this terminal.
 g.get_NDR()
