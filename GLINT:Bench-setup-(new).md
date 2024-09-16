@@ -9,6 +9,12 @@ Points of courtesy:
 
 If any issues are encountered, feel free to message `#bench-help`. 
 
+# Overview
+
+For reference, here is a diagram with indicated elements that will come into play:
+
+![Solidworks](https://github.com/scexao-org/scexao-wiki/blob/main/images/bench_diagram.png)
+
 # `scexao2` setup: Main bench
 IP: 133.40.162.192
 
@@ -32,7 +38,7 @@ To control the source, use an ordinary `scexao2` terminal.
 
 ### Turning the source on/off
 
-(A tip: take new darks for Apapane and Palila before proceeding.)
+(A tip: take new darks for Apapane and Palila before proceeding, with a 'Ctrl B' for both cameras.)
 
 To turn the source on,
 
@@ -201,7 +207,7 @@ ESC       : quit Palila
 ```
 
 ## Apapane camera
-Apapane uses a CRED1 camera (or a CRED2 fallback) to display spectrograph outputs, which appear horizontally on the screen. Below are help commands which are printed when `h` is pressed on the apapane camera window. For GLINT, it is used in full frame (320 x 256) with an H-band filter, and spectra are should appear horizontally. There are various choices for `framerate`, `exposure`, `gain`, `NDR` etc. which the user can play around with, but generally these do not need to be touched. However, `NDR 2` and a `framerate < 2000 Hz` often works well.
+Apapane uses a CRED1 camera (or a CRED2 fallback) to display spectrograph outputs, which appear horizontally on the screen. Below are help commands which are printed when `h` is pressed on the apapane camera window. For GLINT, it is used in full frame (320 x 256) with an H-band filter, and spectra should appear horizontally (with the CRED1; vertical with the CRED2). There are various choices for `framerate`, `exposure`, `gain`, `NDR` etc. which the user can play around with, but generally these do not need to be touched. However, `NDR 2` and a `framerate < 2000 Hz` often works well.
 
 It is not uncommon for the CRED2 camera to be used for apapane instead even though this is not the configuration that will be used during observing for GLINT. It is still usable. Note that the CRED2  full frame will be (640x512) and the spectra will appear vertical. 
 
@@ -420,7 +426,7 @@ Mount opened successfully
 
 See [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI-(new)) for further instructions on operating the GUI.
 
-### Turning stuff off
+### Shutdown
 
 Run the basic setup commands in reverse:
 
