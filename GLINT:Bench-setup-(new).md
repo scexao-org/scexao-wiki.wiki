@@ -32,7 +32,7 @@ This display shows the status of various components and instruments that are par
 
 ## SuperK control
 
-The light source used when testing GLINT is the supercontinuum laser called SuperK 2 SCExAO (spectrum below), which covers Vis & IR wavelengths. 
+The light source used when testing GLINT is the supercontinuum laser called SuperK 2 SCExAO (spectrum [here](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)##Misc)), which covers Vis & IR wavelengths.
 
 To control the source, use an ordinary `scexao2` terminal.
 
@@ -114,26 +114,30 @@ CONTENT:
 ### Sending light to GLINT
 To get light into GLINT, move the photonics pickoff mirror (Photonics PO in the SCExAO status display), which directs 90% of light to photonics. The PSF on Palila will change as the mirror moves, but will return to an point source once complete.
 
-To send light into GLINT, in the `scexao2` xterm run `photonics_pickoff in`. Alternatively, in the same terminal run `photonics_pickoff out`.
+To send light into GLINT, in the `scexao2` xterm run 
+
+```photonics_pickoff in```
+
+Alternatively, in the same terminal run `photonics_pickoff out`.
 
 ### Using IR only (GLINT)
-GLINT uses IR light only, so most of the time the bench is set up for IR use. In this case, the SCExAO status display will show `Dichroic IN`, and `Comp. plate OUT`. 
+GLINT uses IR light only, so most of the time the bench is set up for IR use. In this case, the SCExAO status display will show `Dichroic IN`, and `Comp. plate OUT`. (The compensator plate reproduces the translation of the beam induced by the dichroic, which is tilted.)
 
-If this is not the case, in the `scexao2` xterm run `dichroic in`, then run `compplate`. If the compensator plate was originally displayed as `IN`, this command will move it `OUT`, but if it was initially `OUT`, this will move it `IN`.
+If this is not the case, in the `scexao2` xterm run `dichroic in`, then run `compplate`. If the compensator plate was originally displayed as `IN`, this command will move it `OUT`, but if it was initially `OUT`, this will move it `IN`. 
 
 
 The dichroic splits IR and visible light. When this is not used, there is a compensator plate to account for the change in optics.
 
-### Using IR (GLINT) & Visible (VIS bench)
+### Using IR & Visible
 
-The dichroic must be `OUT` (run `dichroic out`), and the compensator plate must be `IN`.
+The dichroic must be `OUT` (run `dichroic out`), and the compensator plate must be `IN`. (Visible light could be useful for alignment-- for example, in situ alignment with a card. But you can't see it on the science detector.) 
 
-### Using Visible only (VIS bench)
+### Using Visible only
 The dichroic must be `OUT`, the compensator plate must be `IN`, and a 800nm short pass filter must be used (`src_flux filter 2`). This is an eye-safe setting used during alignment.
 
 
 ## Palila camera
-Palila uses a CRED2 camera, and is primarily used to show the SCExAO PSF. Below are help commands which are printed when `h` is pressed on the palila camera window. (ALT is the 'command' button on a Mac.)
+Palila uses a CRED2 camera, and is primarily used to show the SCExAO PSF. Below are help commands which are printed when `h` is pressed on the palila camera window. (Tip: ALT may be your 'command' button if you're using a Mac, depending on the key mapping.)
 
 
 
@@ -511,4 +515,4 @@ tmux a -t glintpg2_fgrab
 source ~/.bashrc
 ``` 
 
-Try re-initialising the cameras in `glintpg_ctrl` tmux. If they don’t initialise, then try to attach to the fgrab tmux. If this does not work, ask #bench-help.
+Try re-initialising the cameras in `glintpg_ctrl` tmux. 
