@@ -125,8 +125,7 @@ GLINT uses IR light only, so most of the time the bench is set up for IR use. In
 
 If this is not the case, in the `scexao2` xterm run `dichroic in`, then run `compplate`. If the compensator plate was originally displayed as `IN`, this command will move it `OUT`, but if it was initially `OUT`, this will move it `IN`. 
 
-
-The dichroic splits IR and visible light. When this is not used, there is a compensator plate to account for the change in optics.
+The dichroic splits IR and visible light, and sends the latter to the SCExAO VIS bench. When this is not used, there is a compensator plate to account for the change in optics.
 
 ### Using IR & Visible
 
