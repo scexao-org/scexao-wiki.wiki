@@ -8,6 +8,7 @@
        * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao5-setup-glint-bench)
     * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
     * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
+    * [Data logging with MILK](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Data-logging-with-MILK)
     * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation)
   * VAMPIRES
     * Observing
