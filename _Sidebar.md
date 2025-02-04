@@ -4,8 +4,8 @@
     * [EngineeringNotes](./AO3K%3AEngineeringNotes)
   * GLINT
     * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)
-       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)#scexao2-setup-main-bench)
-       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)#scexao5-setup-glint-bench)
+       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao2-setup-main-bench)
+       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao5-setup-glint-bench)
     * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
     * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
     * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation)
