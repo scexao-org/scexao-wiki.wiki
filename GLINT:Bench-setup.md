@@ -33,7 +33,7 @@ This display shows the status of various components and instruments that are par
 
 ## SuperK control
 
-The light source used when testing GLINT is the supercontinuum laser called SuperK 2 SCExAO, which covers Vis & IR wavelengths.
+The light source used when testing GLINT is the supercontinuum laser called SuperK 2 SCExAO, which covers Vis & IR wavelengths (see [spectrum](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:User-manual#misc)).
 
 To control the source, use a `sc2` terminal.
 
