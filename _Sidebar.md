@@ -3,12 +3,12 @@
   * AO3K
     * [EngineeringNotes](./AO3K%3AEngineeringNotes)
   * GLINT
-    * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new))
-       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#scexao2-setup-main-bench)
-       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#scexao5-setup-glint-bench)
-    * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices-(new))
-    * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI-(new))
-    * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation-(new))
+    * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)
+       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)#scexao2-setup-main-bench)
+       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)#scexao5-setup-glint-bench)
+    * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
+    * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
+    * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation)
   * VAMPIRES
     * Observing
       * [Calibrations](./VAMPIRES%3AObserving%3ACalibrations)
