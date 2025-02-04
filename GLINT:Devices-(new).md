@@ -25,5 +25,34 @@ Here is handy BM documentation:
 ### Mega Mount 5000
 
 ### Conex Mirrors
+It is unlikely that you will have to realign the Conex stages, because they are upstream of everything else in GLINT and will break the alignment across the system. But if you do, here's the help message on scexao5 that explains commands:
 
+```bash
+scexao@scexao5:✘INT:~/src/device_control [vdeo/glint_agap|✚ 5]$ glint_steering1
+```
+
+```bash
+GLINT Conex AGAP control. X = 1 or 2 for either stage.
+
+Usage:
+    glint_steeringX [-h | --help]
+    glint_steeringX status
+    glint_steeringX u (status|target|goto|nudge|stop|reset) [<pos>]
+    glint_steeringX v (status|target|goto|nudge|stop|reset) [<pos>]
+    glint_steeringX <configuration>
+
+Options:
+    -h, --help   Show this screen
+
+Stage commands:
+    status          Returns the current position of the stage
+    target          Returns the target position of the stage
+    goto  <pos>     Move the stage to the given angle
+    nudge <pos>     Move the stage relatively by the given angle
+    stop            Stop the stage
+    reset           Reset the stage
+
+Configurations:
+     1: MySave                 {u=0.000 unit, v=0.000 unit}
+```
 ### Cameras
