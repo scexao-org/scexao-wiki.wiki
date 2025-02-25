@@ -549,3 +549,13 @@ source ~/.bashrc
 ``` 
 
 Try re-initialising the cameras in `glintpg_ctrl` tmux. 
+
+### Is someone using the bench while I am? [🤔](https://emojipedia.org/thinking-face)
+
+Check logging details here:
+
+```
+cd /media/data/20250225/logging
+```
+
+E.g. to check the nd filter log, check `src_flux_nd1.log`, `src_flux_nd2.log`, and `src_flux_nd3.log`.
