@@ -21,6 +21,13 @@ Here is handy BM documentation:
 - [BMC index page](https://drive.google.com/file/d/1uSXSkKnwEL9OBWyK1HrI6PWm2FNABqDu/view?usp=drive_link) (Need to open separately in a browser)
 - [BMC page](https://drive.google.com/file/d/1fWl5NYDKBy3yo4QCmDSIpLJR27k7trH1/view?usp=drive_link) (Need to open separately in a browser)
 
+#### Invalid Driver 
+
+This requires a reboot of scexao5. To reboot sc5:
+
+1. Run `cam-killall` on sc5 for good measure.
+2. Check `milk-streamCTRL` and kill anything else manually if the cameras are still spinning.
+3. `sudo reboot`
 
 ### Mega Mount 5000
 
