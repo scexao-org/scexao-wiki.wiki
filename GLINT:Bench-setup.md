@@ -133,6 +133,12 @@ Alternatively, in the same terminal run:
 photonics_pickoff out
 ```
 
+Update 13/04/25: During early March around observing, this pickoff became very slow to move. On 24/03/25, it was getting stuck around 16.88 mm. The present solution is the removal of the K-band dichroic for now, and placing the pickoff mirror in that flip mount. So to switch between sending like in/out of GLINT, run:
+
+```
+photonics_pickoff_type
+```
+
 ### Using IR only (GLINT)
 GLINT uses IR light only. If the bench is set up for IR use, the SCExAO status display will show `Dichroic IN`, and `Comp. plate OUT`. 
 
