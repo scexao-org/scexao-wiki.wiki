@@ -1,8 +1,10 @@
-## Terminal line control
+## MEMS DM
 
-### MEMS DM
+The Boston Micromachine DM tmux also lives on `scexao5`, like the alignment cameras. To locate the source code for setting up the DM in SHM, on sc5 go to:
 
-The Boston Micromachine DM tmux also lives on `scexao5`, like the alignment cameras.
+```
+/home/scexao/src/hardwaresecrets/interfaces/bmc111/runBMChex111.c
+```
 
 ## Initial checks
 
@@ -21,7 +23,7 @@ Here is handy BM documentation:
 - [BMC index page](https://drive.google.com/file/d/1uSXSkKnwEL9OBWyK1HrI6PWm2FNABqDu/view?usp=drive_link) (Need to open separately in a browser)
 - [BMC page](https://drive.google.com/file/d/1fWl5NYDKBy3yo4QCmDSIpLJR27k7trH1/view?usp=drive_link) (Need to open separately in a browser)
 
-#### Invalid Driver 
+#### Invalid Driver Error
 
 This requires a reboot of scexao5. To reboot sc5:
 
