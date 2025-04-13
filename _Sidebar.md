@@ -10,6 +10,7 @@
     * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
     * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
     * [Data logging with MILK](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Data-logging-with-MILK)
+    * [Setting up fringe tracking](https://github.com/scexao-org/scexao-wiki/wiki/Setting-up-Fringe-Tracking)
     * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation)
   * VAMPIRES
     * Observing
