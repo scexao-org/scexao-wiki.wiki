@@ -16,7 +16,6 @@ Is the DM controller showing up in the device tree?
 
 > `ls -l /dev/ | grep bmc`
 
-
 Here is handy BM documentation: 
 - [BM SDK](https://drive.google.com/file/d/1jWN1vs-syo4SM_P9ULmyWTnoW_qfC1BK/view?usp=drive_link)
 - [BM SDK Python](https://drive.google.com/file/d/1VJfWVqTzb-u0dUPR1jNTpz3xFGaPxvAw/view?usp=drive_link)
