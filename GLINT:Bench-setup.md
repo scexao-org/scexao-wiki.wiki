@@ -566,7 +566,7 @@ If there is a repeating error in the `glintpg_ctrl` tmux (which happens often), 
 tmux kill-session -t glintpg_ctrl
 ```
 
-Then continue to [Initialising cameras](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup-(new)#initialising-cameras).
+Then continue to [Initialising cameras](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#initialising-cameras).
 
 
 ### Point grey cameras aren't initialising
