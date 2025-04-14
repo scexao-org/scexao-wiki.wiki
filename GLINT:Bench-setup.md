@@ -511,6 +511,26 @@ apapane &
 
 * If this doesn't work, ask `#bench-help`.
 
+### `scexao2` VNC froze
+
+See [SCExAO User Guide](https://docs.google.com/document/d/1xhOwV-4IwmwA6wljaVThrsJULG8Mx6RP4_WNyXylOuQ/edit?tab=t.0#heading=h.5jfp2ud0thfu). Should be the following steps:
+
+1. In a sc2 terminal (ssh from a different scexao computer), kill the VNC:
+```
+vncserver -kill :1
+```
+
+2. From the home directory of the sc2 terminal:
+```
+./startVNC
+```
+
+3. VNC should be revived.
+
+4. Reopen the dmsiplee and pueocam:
+```
+vncviewer scexao6:7
+```
 ### Apapane size-changing bug
 
 If the apapane terminal prints 
