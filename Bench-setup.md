@@ -1,13 +1,13 @@
-* [Overview](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#overview)
-* [scexao2 bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao2-setup-main-bench)
-  * [Lab source](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#superk-control)
-  * [Palila](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#palila-camera)
-  * [Apapane](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#apapane-camera)
-  * [Spectrograph Control](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#ir-spectrograph-fiber-manual-alignment-spectrograph-control)
-* [scexao5 bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao5-setup-glint-bench)
-  * [Camera setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#camera-setup)
-  * [GUI setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#gui-setup)
-* [Troubleshooting](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#troubleshooting)
+* [Overview](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#overview)
+* [scexao2 bench setup](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#scexao2-setup-main-bench)
+  * [Lab source](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#superk-control)
+  * [Palila](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#palila-camera)
+  * [Apapane](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#apapane-camera)
+  * [Spectrograph Control](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#ir-spectrograph-fiber-manual-alignment-spectrograph-control)
+* [scexao5 bench setup](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#scexao5-setup-glint-bench)
+  * [Camera setup](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#camera-setup)
+  * [GUI setup](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#gui-setup)
+* [Troubleshooting](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#troubleshooting)
 
 There are various SCExAO computers. GLINT users will need to control scexao2 & scexao5. To ssh between SCExAO computers, use `ssh sc2`, `ssh sc5` etc. into any `xterm` terminal.
 
@@ -375,7 +375,7 @@ IP: (ask for this)
 
 VNC screen: 3
 
-All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#initialising-cameras).
+All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#initialising-cameras).
 
 To open new terminals, `right-click -> Terminal Emulator`.
 
@@ -566,7 +566,7 @@ If there is a repeating error in the `glintpg_ctrl` tmux (which happens often), 
 tmux kill-session -t glintpg_ctrl
 ```
 
-Then continue to [Initialising cameras](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#initialising-cameras).
+Then continue to [Initialising cameras](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#initialising-cameras).
 
 
 ### Point grey cameras aren't initialising
