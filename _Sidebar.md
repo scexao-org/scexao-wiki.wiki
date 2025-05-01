@@ -3,10 +3,10 @@
   * AO3K
     * [EngineeringNotes](./AO3K%3AEngineeringNotes)
   * GLINT
-    * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup)
-       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao2-setup-main-bench)
-       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#scexao5-setup-glint-bench)
-       * [Troubleshooting bench issues](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Bench-setup#troubleshooting)
+    * [Bench setup](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup)
+       * [`scexao2` bench](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#scexao2-setup-main-bench)
+       * [`scexao5` bench](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#scexao5-setup-glint-bench)
+       * [Troubleshooting bench issues](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#troubleshooting)
     * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
     * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
     * [Data logging with MILK](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Data-logging-with-MILK)
