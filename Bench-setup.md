@@ -464,7 +464,7 @@ Mount opened successfully
 
 <img width="269" alt="image" src="https://github.com/user-attachments/assets/06dd86dc-08c5-48a1-966d-b68774ee9281">
 
-See [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI-(new)) for further instructions on operating the GUI.
+See [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI) for further instructions on operating the GUI.
 
 ### Bench reset
 
