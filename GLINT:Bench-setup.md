@@ -27,7 +27,7 @@ For reference, here is a diagram with indicated elements that will come into pla
 ![Solidworks](https://github.com/scexao-org/scexao-wiki/blob/main/images/bench_diagram.png)
 
 # `scexao2` setup: Main bench
-IP: 133.40.162.192
+IP: (ask for this)
 
 VNC screen: 5901
 
@@ -371,7 +371,7 @@ If not all 12 outputs are visible:
 
 # `scexao5` setup: GLINT bench
 
-IP: 133.40.161.194
+IP: (ask for this)
 
 VNC screen: 3
 
