@@ -63,4 +63,24 @@ Stage commands:
 Configurations:
      1: MySave                 {u=0.000 unit, v=0.000 unit}
 ```
+
+***
+
 ### Cameras
+
+#### Point grey cameras
+
+
+Manufacturer: Point Grey Research, Inc. 
+
+Product: Chameleon3 CM3-U3-13Y3M
+
+Pixel size: 4.3um x 4.3um
+
+Sensor: ON Semi PYTHON 1300
+
+See the below QE plot for the imaging sensor. GLINT pt grey cameras are monochromatic.
+
+<img width="800" height="523" alt="point grey sensor qe plot" src="https://github.com/user-attachments/assets/ab04e115-f960-4ef0-bbc0-59ff916064ac" />
+
+
