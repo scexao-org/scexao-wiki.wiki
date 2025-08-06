@@ -22,6 +22,21 @@ Here is handy BM documentation:
 - [BMC index page](https://drive.google.com/file/d/1uSXSkKnwEL9OBWyK1HrI6PWm2FNABqDu/view?usp=drive_link) (Need to open separately in a browser)
 - [BMC page](https://drive.google.com/file/d/1fWl5NYDKBy3yo4QCmDSIpLJR27k7trH1/view?usp=drive_link) (Need to open separately in a browser)
 
+
+
+### Launching the DM driver
+
+Enter the `glint_dm` tmux and run:
+
+```
+milk-makecsetandrt $$ g_work 45
+```
+
+```
+hwint_bmc111 -r -g 
+```
+
+
 #### Invalid Driver Error
 
 This requires a reboot of scexao5. To reboot sc5:
