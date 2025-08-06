@@ -33,7 +33,7 @@ milk-makecsetandrt $$ g_work 45
 ```
 
 ```
-hwint_bmc111 -r -g 
+hwint-bmc111 -r -g 
 ```
 
 
