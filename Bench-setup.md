@@ -552,6 +552,9 @@ Run the following in a `scexao2` terminal:
  rm /milk/shm/apapane_*.im.shm
 ```
 
+### Palila PSF in the corner of the detector
+Ah that's the classical problem of the camera switching from full frame to half frame in a corner. If this happens, do a CTRL+ALT+F on Palila to go to full frame, wait ~30 s (until you have a running 640x512 image), then do CTRL+ALT+0 to go back to the default half frame centered on the detector.
+
 ### How to move optics unrelated to GLINT
 1. Try `TAB` completing e.g. if you want to move the dichroic, try `dichroic <tab>` and see the available scripts
 2. Look directly in `~/Instrument-Control-Main/bin/devices`
