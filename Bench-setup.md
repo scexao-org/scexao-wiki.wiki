@@ -490,7 +490,7 @@ The command `camstart` is run on `scexao5`, but this command can be run on `scex
 * If this doesn't work:
 1. `camstart -s palila`
 2. `ssh sc5`
-3. `/opt/EDTpdv/serial_cmd -u 3 status`
+3. `/opt/EDTpdv/serial_cmd -u 3 status`. This is to check palila status, Use `-u 1 status` to check apapane status, and `-u 0 temp` to check ocam.
 4. If nothing shows, `ssh sc2`
 5. `palila_power off`
 6. `palila_power on`
