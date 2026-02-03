@@ -11,6 +11,8 @@
 
 There are various SCExAO computers. GLINT users will need to control scexao2 & scexao5. To ssh between SCExAO computers, use `ssh sc2`, `ssh sc5` etc. into any `xterm` terminal.
 
+Note: Tunable filter is [this](https://www.nktphotonics.com/products/supercontinuum-white-light-lasers/superk-lltf/).
+
 Points of courtesy:
 
 * Schedule your bench use in the SCExAO calendar
