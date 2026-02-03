@@ -375,6 +375,8 @@ If not all 12 outputs are visible:
 
 IP: (ask for this)
 
+Input pupil size: 10.6mm (since the focal length of the lens upstream of GLINT is 150mm).
+
 VNC screen: 3
 
 All GLINT code and data can be found in `/home/scexao/glint/`. Whenever `scexao5` is power cycled, GLINT users must set up the bench again. This will involve [setting up the tmux](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#initialising-cameras).
