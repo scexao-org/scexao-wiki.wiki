@@ -168,7 +168,9 @@ laptop $> ssh A # passwordless
 A $> ssh B # you're now using the keys from laptop to connect to B. B knows these keys. Passwordless.
 ```
 
-**Very useful for github** for private repositories.
+**Very useful for github** for private repositories. Why? For 3rd party services, keys are meant to authenticate you as a __user__, not authenticate a __machine__.
+
+Example:
 Alice and Bob work on a SCExAO server, using a private github repo.
 Alice does the initial clone on server `scexao`, using her agent.
 ```bash
