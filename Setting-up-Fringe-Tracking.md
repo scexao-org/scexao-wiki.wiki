@@ -153,5 +153,7 @@ cacao-modalstatsTUI
 
 17. Turn on [message logging](https://cacao-org.github.io/docs/cacao_message_logging.html). You can check the log in `/home/scexao/AOloop/logdir-glint1`
 
+18. Consider taking a selfRM. In `cacao-fpsctrl-TUI` navigate to `mfilt-1` -> `selfRM` and set `pokeampl = 0.02`, `nbiter = 256`. Then `enable`. You can find the result in `...glint1-rootdir/glint1-rundir/selfRM.fits`. In ds9, set the scale to be between `0` and `1`. 
+
 
 
