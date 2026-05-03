@@ -9,7 +9,7 @@
        * [Troubleshooting bench issues](https://github.com/scexao-org/scexao-wiki/wiki/Bench-setup#troubleshooting)
     * [Devices](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Devices)
     * [GUI](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:GUI)
-    * [Alignment scans](https://github.com/scexao-org/scexao-wiki/wiki/Alignment-scans)
+    * [Aligning GLINT](https://github.com/scexao-org/scexao-wiki/wiki/Aligning-GLINT))
     * [Data logging with MILK](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:Data-logging-with-MILK)
     * [Setting up fringe tracking](https://github.com/scexao-org/scexao-wiki/wiki/Setting-up-Fringe-Tracking)
     * [New chip installation](https://github.com/scexao-org/scexao-wiki/wiki/GLINT:New-chip-installation)
