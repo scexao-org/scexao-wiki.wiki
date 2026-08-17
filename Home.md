@@ -13,10 +13,11 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * ...
 
 ### SCExAO Software
+* [Gen2 Integration]()
 * ...
 
 ### VAMPIRES (deprecated)
-> ⚠️ this VAMPIRES information is deprecated as of June 2023
+> ⚠️ This VAMPIRES information is deprecated as of June 2023
 * [VAMPIRES Observing: Calibrations](./VAMPIRES:Observing:Calibrations)
 * [VAMPIRES Observing: Standard-modes](./VAMPIRES:Observing:Standard-modes)
 * [VAMPIRES Observing: Halpha-SDI-mode](./VAMPIRES:Observing:Halpha-SDI-mode)
