@@ -13,7 +13,7 @@ This is a place for instructions, procedures, notes, and anything else needed to
 * ...
 
 ### SCExAO Software
-* [Gen2 Integration]()
+* [Gen2 Integration](./Software:Gen2-integration)
 * ...
 
 ### VAMPIRES (deprecated)
